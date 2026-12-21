@@ -233,7 +233,7 @@ const Dashboard = () => {
         <div className="dashboard-bokeh dashboard-bokeh-1" />
         <div className="dashboard-bokeh dashboard-bokeh-2" />
 
-        <div className="container" style={{ position: 'relative', zIndex: 2 }}>
+        <div className="container" style={{ position: 'relative', zIndex: 2, marginTop:'80px' }}>
           <span style={{
             fontSize: '10px',
             fontFamily: 'sans-serif',

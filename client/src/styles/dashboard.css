@@ -1675,3 +1675,205 @@
     font-size: 8px !important;
   }
 }
+
+/* Dashboard Left Side Navigation - Animations */
+
+/* Sidebar entrance animation */
+.dashboard-sidebar {
+  animation: slideInLeft 0.5s ease-out;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* User info section fade in */
+.dashboard-user-info {
+  animation: fadeInUp 0.6s ease-out 0.1s backwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Avatar animation */
+.dashboard-avatar {
+  animation: scaleIn 0.5s ease-out 0.2s backwards;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-avatar:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 24px rgba(201, 187, 160, 0.3);
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Navigation buttons - staggered animation */
+.dashboard-nav-btn {
+  animation: slideInLeft 0.4s ease-out backwards;
+  transition: all 0.3s ease;
+}
+
+.dashboard-nav-btn:nth-child(1) {
+  animation-delay: 0.3s;
+}
+
+.dashboard-nav-btn:nth-child(2) {
+  animation-delay: 0.35s;
+}
+
+.dashboard-nav-btn:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+.dashboard-nav-btn:nth-child(4) {
+  animation-delay: 0.45s;
+}
+
+.dashboard-nav-btn:nth-child(5) {
+  animation-delay: 0.5s;
+}
+
+/* Logout button special animation */
+.dashboard-logout-btn {
+  animation: slideInLeft 0.4s ease-out 0.6s backwards;
+}
+
+/* Navigation button hover effects */
+.dashboard-nav-btn:hover {
+  transform: translateX(8px);
+  background: rgba(201, 187, 160, 0.1);
+}
+
+.dashboard-nav-btn.active {
+  transform: translateX(8px);
+  background: rgba(201, 187, 160, 0.15);
+  border-left: 3px solid var(--color-clay);
+  animation: pulseActive 0.5s ease;
+}
+
+@keyframes pulseActive {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(201, 187, 160, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(201, 187, 160, 0);
+  }
+}
+
+/* Navigation button icon animation */
+.dashboard-nav-btn svg {
+  transition: transform 0.3s ease;
+}
+
+.dashboard-nav-btn:hover svg {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.dashboard-nav-btn.active svg {
+  transform: scale(1.15);
+}
+
+/* Divider animation */
+.dashboard-nav-divider {
+  animation: expandWidth 0.6s ease-out 0.55s backwards;
+  transform-origin: left;
+}
+
+@keyframes expandWidth {
+  from {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+/* Sidebar card background animation */
+.dashboard-sidebar-card {
+  animation: fadeIn 0.5s ease-out;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-sidebar-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* User name and email animations */
+.dashboard-user-name {
+  animation: fadeInUp 0.5s ease-out 0.25s backwards;
+}
+
+.dashboard-user-email {
+  animation: fadeInUp 0.5s ease-out 0.3s backwards;
+}
+
+/* Smooth color transitions */
+.dashboard-nav-btn span {
+  transition: color 0.3s ease;
+}
+
+.dashboard-nav-btn:hover span {
+  color: var(--color-clay);
+}
+
+/* Loading state animation */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+/* Add ripple effect on click */
+.dashboard-nav-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.dashboard-nav-btn::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(201, 187, 160, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.dashboard-nav-btn:active::after {
+  width: 300px;
+  height: 300px;
+}

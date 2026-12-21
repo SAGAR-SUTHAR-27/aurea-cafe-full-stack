@@ -807,3 +807,335 @@ height: 370px;
   backdrop-filter: blur(px);
   -webkit-backdrop-filter: blur(10px);
 }
+
+/* ── About Section Responsive ── */
+@media (max-width: 850px) {
+  .section .container > div[style*="display: grid"] {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+
+  .about-img {
+    order: 1;
+    margin-bottom: 40px;
+  }
+
+  /* Ensure proper spacing on About Section */
+  section.bg-walnut-deep {
+    padding-top: 150px !important;
+    padding-bottom: 80px !important;
+  }
+
+  section.bg-walnut-deep .container {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+}
+
+/* ── Home Page - 400px and below Comprehensive Fix ── */
+@media (max-width: 400px) {
+  /* Container padding */
+  .container {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  /* Section padding */
+  .section {
+    padding: 60px 0 !important;
+  }
+
+  /* Section titles */
+  .section-title {
+    font-size: 24px !important;
+    line-height: 1.2 !important;
+  }
+
+  .section-intro {
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+    margin-bottom: 32px !important;
+  }
+
+  /* Menu Container */
+  .home-menu-container {
+    padding: 24px 16px !important;
+    border-radius: 8px !important;
+    margin: 0 auto !important;
+  }
+
+  .home-menu-container img[src*="retro-corner"] {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  /* Menu Tabs */
+  .home-menu-tabs {
+    gap: 6px !important;
+    margin-bottom: 20px !important;
+  }
+
+  .home-menu-tab {
+    padding: 6px 10px !important;
+    font-size: 8px !important;
+    letter-spacing: 1px !important;
+  }
+
+  /* Menu Items */
+  .home-menu-item {
+    margin-bottom: 16px !important;
+  }
+
+  .home-menu-item-name {
+    font-size: 14px !important;
+  }
+
+  .home-menu-item-price {
+    font-size: 14px !important;
+  }
+
+  .home-menu-item-desc {
+    font-size: 11px !important;
+    line-height: 1.5 !important;
+  }
+
+  .home-menu-divider {
+    margin: 20px 0 !important;
+  }
+
+  /* Menu Showcase Images */
+  .home-menu-showcase {
+    height: 160px !important;
+    margin-bottom: 24px !important;
+  }
+
+  .home-menu-showcase-img-wrap {
+    width: 120px !important;
+    height: 160px !important;
+  }
+
+  .home-menu-showcase-img-wrap.img-left {
+    transform: translateX(-30px) rotate(-3deg) !important;
+  }
+
+  .home-menu-showcase-img-wrap.img-right {
+    transform: translateX(30px) rotate(3deg) !important;
+  }
+
+  /* About Section */
+  .about-img {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 24px 0 !important;
+  }
+
+  .about-img > div {
+    border-width: 2px !important;
+  }
+
+  .about-img img {
+    max-height: 300px !important;
+  }
+
+  /* About Section - Badge positioning */
+  .about-img > div:last-child {
+    top: -30px !important;
+    right: -30px !important;
+    width: 110px !important;
+    height: 110px !important;
+  }
+
+  /* About Section - Text content */
+  section.bg-walnut-deep h2 {
+    font-size: 28px !important;
+    line-height: 1.2 !important;
+    margin-bottom: 16px !important;
+  }
+
+  section.bg-walnut-deep p {
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+  }
+
+  /* Book Through Call widget */
+  div[style*="Book Through Call"] {
+    padding: 10px 16px !important;
+  }
+
+  div[style*="Book Through Call"] span:first-child {
+    font-size: 10px !important;
+  }
+
+  div[style*="Book Through Call"] a {
+    font-size: 15px !important;
+  }
+
+  /* About Section - Grid container */
+  section.bg-walnut-deep .container > div {
+    gap: 24px !important;
+  }
+
+  /* About Section - Center alignment on mobile */
+  section.bg-walnut-deep .container > div > div {
+    text-align: center !important;
+  }
+
+  /* Special Dish Section */
+  .special-dish-video-wrapper {
+    height: 280px !important;
+    width: 100% !important;
+  }
+
+  .special-dish-video-wrapper video {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+
+  /* Special Dish - Retro corners */
+  div[style*="padding: '80px 60px'"] {
+    padding: 32px 16px !important;
+  }
+
+  div[style*="padding: '80px 60px'"] img[src*="retro-corner"] {
+    width: 50px !important;
+    height: 50px !important;
+  }
+
+  /* Top Notch Section - Category Cards */
+  .sticky-card-style h3 {
+    font-size: 18px !important;
+  }
+
+  .sticky-img-wrapper {
+    width: 90% !important;
+    max-width: 220px !important;
+    margin-bottom: 16px !important;
+  }
+
+  .view-menu-link {
+    font-size: 11px !important;
+    padding: 8px 16px !important;
+  }
+
+  .sticky-tape {
+    width: 60px !important;
+    height: 20px !important;
+  }
+
+  /* Background decorations - hide on small screens */
+  .left-img,
+  .left-food {
+    display: none !important;
+  }
+
+  /* Badge adjustments */
+  .ring {
+    width: 70px !important;
+    height: 70px !important;
+  }
+
+  .badge-text {
+    font-size: 9px !important;
+  }
+
+  .badge-text2 {
+    font-size: 14px !important;
+  }
+
+  .sagar {
+    width: 110px !important;
+  }
+
+  /* Form labels and decorations */
+  .form-label {
+    font-size: 8px !important;
+    letter-spacing: 2px !important;
+  }
+
+  .decoration-img,
+  img[alt="Decoration"] {
+    width: 70px !important;
+    margin-top: 12px !important;
+    margin-bottom: 16px !important;
+  }
+
+  /* Buttons */
+  .btn {
+    font-size: 12px !important;
+    padding: 11px 20px !important;
+  }
+
+  /* Grid adjustments */
+  .grid-cols-3,
+  .md-grid-cols-3 {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+
+  /* Zigzag effect removal on mobile */
+  .zigzag-down {
+    margin-top: 0 !important;
+  }
+}
+
+/* ── About Section (Our Story) - 450px and below ── */
+@media (max-width: 450px) {
+  /* About Section specific fixes */
+  .about-img {
+    width: 80% !important;
+    margin: 0 !important;
+  }
+
+  .about-img > div {
+    padding: 8px !important;
+  }
+
+  .about-img img {
+    max-height: 280px !important;
+  }
+
+  /* Badge */
+  .about-img > div:last-child {
+    top: -25px !important;
+    right: -25px !important;
+    width: 100px !important;
+    height: 100px !important;
+  }
+
+  .ring {
+    width: 65px !important;
+    height: 65px !important;
+  }
+
+  .badge-text {
+    font-size: 8px !important;
+  }
+
+  .badge-text2 {
+    font-size: 13px !important;
+  }
+
+  .sagar {
+    width: 100px !important;
+    left: 0px !important;
+    top: -10px !important;
+  }
+
+  /* Text content */
+  section.bg-walnut-deep h2 {
+    font-size: 26px !important;
+    margin-bottom: 14px !important;
+  }
+
+  section.bg-walnut-deep p {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+    margin-bottom: 16px !important;
+  }
+
+  /* Book widget */
+  section.bg-walnut-deep div[style*="padding: '12px 20px'"] {
+    padding: 10px 16px !important;
+  }
+}

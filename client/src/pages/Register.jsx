@@ -87,8 +87,8 @@ const Register = () => {
           zIndex: 2
         }}>
           {/* Header */}
-          <div style={{ textAlign: 'center', marginBottom: '40px' }}>
-            <Coffee size={48} color="#c9bba0" style={{ marginBottom: '20px' }} />
+          <div style={{ textAlign: 'center', marginBottom: '40px', marginTop:'80px'}}>
+            {/* <Coffee size={48} color="#c9bba0" style={{ marginBottom: '20px' }} /> */}
             
             <img 
               src={decorationImg} 

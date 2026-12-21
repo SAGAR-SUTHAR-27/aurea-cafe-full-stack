@@ -111,7 +111,7 @@
 }
 
 .gap-4 {
-  gap: 16px;
+  gap: 15px;
 }
 
 .gap-6 {
@@ -267,23 +267,16 @@ nav {
 
 .about-img {
   width: 80%;
-margin-right: 50px;
-z-index: 1;
-  ;
-}
-@media (max-width: 400px) {
-.about-img{
-margin-top: 200px;
-}
-
+  margin-right: 50px;
+  z-index: 1;
 }
 
 @media (max-width: 754px) {
-  .about-img{
-margin-right: 0px;
-margin-top: 50px;  }
+  .about-img {
+    margin-right: 0px;
+    margin-top: 50px;
+  }
 }
-
 
 @media (max-width: 600px) {
   .about-img {
@@ -682,7 +675,7 @@ footer::before {
 
   /* Hero text adjustments */
   .container h1 {
-    font-size: clamp(32px, 5vw, 48px) !important;
+    font-size: clamp(82px, 5vw, 48px) !important;
     gap: 8px !important;
   }
 
@@ -716,7 +709,12 @@ footer::before {
     height: 60px !important;
   }
 }
+@media (max-width: 620px) {
+.container h1 {
+    font-size: clamp(52px, 5vw, 48px) !important;
+}
 
+}
 @media (max-width: 480px) {
   /* Further reduce padding on small screens */
   section[style*="paddingTop: '140px'"] {
@@ -730,7 +728,7 @@ footer::before {
 
   /* Smaller hero text */
   .container h1 {
-    font-size: clamp(24px, 5vw, 36px) !important;
+    font-size: clamp(44px, 5vw, 36px) !important;
     gap: 6px !important;
     margin-bottom: 16px !important;
   }
@@ -763,7 +761,7 @@ footer::before {
 @media (max-width: 450px) {
   /* Extra small screens - hero heading */
   .container h1 {
-    font-size: 20px !important;
+    font-size: 40px !important;
     letter-spacing: 1px !important;
   }
 
@@ -818,7 +816,7 @@ footer::before {
 
   /* Gallery hero h1 adjustments */
   .container h1 {
-    font-size: 24px !important;
+    font-size: 30px !important;
     flex-wrap: wrap !important;
   }
 
@@ -827,21 +825,14 @@ footer::before {
     width: 35px !important;
   }
 }
- .bg-walnut-deep{
-padding-top: 90px;
- }
- @media (max-width: 850px) {
-  .bg-walnut-deep{
- padding-top: 120px;
-  }
-
+.bg-walnut-deep {
+  padding-top: 90px;
 }
- @media (max-width: 400px) {
-  .bg-walnut-deep{
- padding-top: 170px;
- height: 860px;
-  }
 
+@media (max-width: 850px) {
+  .bg-walnut-deep {
+    padding-top: 120px;
+  }
 }
 
 @media (max-width: 320px) {
@@ -883,87 +874,10 @@ padding-top: 90px;
 }
 
 @media (max-width: 400px) {
-  /* Further reduce grid rows height */
+  /* Gallery grid adjustments */
   .container > div[style*="display: grid"] {
     grid-auto-rows: 300px !important;
-  }
-
-  /* Reduce gap */
-  .container > div[style*="display: grid"] {
     gap: 20px !important;
-  }
-}
-
-/* About Us Page - Fix hero section visibility on small screens */
-@media (max-width: 370px) {
-  /* Ensure About section is visible */
-  .section.bg-walnut-deep {
-    padding-top: 200px !important;
-  }
-
-  /* Black header section above */
-  section[style*="paddingTop: '100px'"] {
-    padding-top: 80px !important;
-  }
-
-  /* Fix grid minmax causing overflow */
-  div[style*="gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))'"] {
-    grid-template-columns: 1fr !important;
-  }
-
-  /* Ensure container doesn't overflow */
-  .container {
-    padding-left: 16px !important;
-    padding-right: 16px !important;
-  }
-
-  /* About section container */
-  .section.bg-walnut-deep .container {
-    max-width: 100% !important;
-    overflow: visible !important;
-  }
-}
-
-@media (max-width: 320px) {
-  /* Extra small - ensure top visibility */
-  .section.bg-walnut-deep {
-    padding-top: 100px !important;
-  }
-
-  section[style*="paddingTop: '100px'"] {
-    padding-top: 60px !important;
-  }
-}
-
-/* About Section - Add gap between Read More and image on small screens */
-@media (max-width: 400px) {
-  /* Increase gap in grid */
-  div[style*="gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))'"] {
-    gap: 48px !important;
-  }
-
-  /* Add margin to about image */
-  .about-img {
-    margin-top: 20px !important;
-  }
-
-  /* Add spacing to left side content */
-  div[style*="display: 'flex'"][style*="flexDirection: 'column'"][style*="alignItems: 'center'"] {
-    padding-bottom: 20px !important;
-  }
-}
-
-@media (max-width: 400px) {
-  /* More gap on extra small screens */
-  div[style*="gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))'"] {
-    gap: 56px !important;
-  }
-
-  .about-img {
-    margin-top: 330px !important;
-  }
-  .height{
-    height: 1400px;
   }
 }
 
@@ -1432,4 +1346,185 @@ justify-self: center;
   div[style*="padding: '40px'"] > img {
     display: none !important;
   }
+}
+
+/* Register Page - Full Name, Email, and Password Responsive Fixes */
+
+/* Register page - same responsive styles as Login */
+@media (max-width: 768px) {
+  /* Register card */
+  div[style*="padding: '40px'"][style*="borderRadius: '16px'"] {
+    padding: 28px !important;
+  }
+
+  /* Full Name, Email, Password inputs */
+  input[type="text"],
+  input[type="email"],
+  input[type="password"] {
+    padding: 12px 14px 12px 42px !important;
+    font-size: 14px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Register card compact */
+  div[style*="padding: '40px'"][style*="borderRadius: '16px'"] {
+    padding: 24px !important;
+    border-radius: 12px !important;
+  }
+
+  /* Full Name, Email, Password inputs */
+  input[type="text"],
+  input[type="email"],
+  input[type="password"] {
+    padding: 11px 12px 11px 40px !important;
+    font-size: 13px !important;
+  }
+
+  /* Form input icons */
+  div[style*="position: 'relative'"] > svg {
+    width: 16px !important;
+    height: 16px !important;
+    left: 12px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Small mobile - Register */
+  div[style*="padding: '40px'"][style*="borderRadius: '16px'"] {
+    padding: 20px !important;
+  }
+
+  /* Full Name, Email, Password inputs */
+  input[type="text"],
+  input[type="email"],
+  input[type="password"] {
+    padding: 10px 11px 10px 38px !important;
+    font-size: 12px !important;
+  }
+
+  /* Icons */
+  div[style*="position: 'relative'"] > svg {
+    width: 15px !important;
+    height: 15px !important;
+    left: 11px !important;
+  }
+}
+
+@media (max-width: 370px) {
+  /* Extra small - Register */
+  div[style*="padding: '40px'"][style*="borderRadius: '16px'"] {
+    padding: 16px !important;
+  }
+
+  /* Full Name, Email, Password inputs */
+  input[type="text"],
+  input[type="email"],
+  input[type="password"] {
+    padding: 9px 10px 9px 36px !important;
+    font-size: 11px !important;
+  }
+
+  /* Icons */
+  div[style*="position: 'relative'"] > svg {
+    width: 14px !important;
+    height: 14px !important;
+    left: 10px !important;
+  }
+}
+
+/* Mobile Sidebar - Slide from Left with Animations */
+
+/* Hide mobile menu icon on desktop */
+.mobile-menu-icon,
+.mobile-user-btn {
+  display: none !important;
+}
+
+/* Slide in from LEFT animation */
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Fade in animation for overlay */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Mobile sidebar hover effects */
+.mobile-sidebar a:hover {
+  background: rgba(201, 187, 160, 0.2) !important;
+  transform: translateX(4px);
+}
+
+/* Show mobile menu icon and user button on mobile */
+@media (max-width: 850px) {
+  .mobile-menu-icon,
+  .mobile-user-btn {
+    display: block !important;
+  }
+
+  /* Hide desktop nav */
+  .desktop-only {
+    display: none !important;
+  }
+
+  /* Adjust mobile sidebar width */
+  .mobile-sidebar {
+    width: 280px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Wider sidebar on small screens */
+  .mobile-sidebar {
+    width: 70% !important;
+    max-width: 300px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Full width on very small screens */
+  .mobile-sidebar {
+    width: 85% !important;
+    max-width: 320px !important;
+  }
+
+  .mobile-sidebar ul {
+    gap: 12px !important;
+  }
+
+  .mobile-sidebar a {
+    padding: 10px 14px !important;
+    font-size: 14px !important;
+  }
+}
+
+@media (max-width: 370px) {
+  /* Extra small screens */
+  .mobile-sidebar {
+    width: 90% !important;
+  }
+
+  .mobile-sidebar a {
+    padding: 9px 12px !important;
+    font-size: 13px !important;
+  }
+}
+
+/* Prevent body scroll when sidebar is open */
+body:has(.mobile-sidebar-overlay) {
+  overflow: hidden;
 }
