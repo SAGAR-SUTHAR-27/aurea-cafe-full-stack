@@ -1534,3 +1534,144 @@
     font-size: 12px !important;
   }
 }
+
+/* Profile Settings - Make text smaller on mobile */
+@media (max-width: 600px) {
+  /* Profile Settings heading */
+  .dashboard-card div[style*="justifyContent: 'space-between'"] h3 {
+    font-size: 15px !important;
+  }
+
+  /* Form labels smaller */
+  .dashboard-card label[style*="display: 'block'"],
+  .dashboard-form-group label {
+    font-size: 11px !important;
+  }
+
+  /* Input text smaller */
+  .dashboard-card input[type="text"],
+  .dashboard-card input[type="email"],
+  .dashboard-card input[type="password"],
+  .dashboard-input {
+    font-size: 13px !important;
+    padding: 10px !important;
+  }
+
+  /* Button text smaller */
+  .dashboard-card button {
+    font-size: 12px !important;
+  }
+
+  /* Photo upload section text */
+  .dashboard-card div[style*="display: 'flex'"][style*="alignItems: 'center'"][style*="gap: '24px'"] h4 {
+    font-size: 14px !important;
+  }
+
+  .dashboard-card div[style*="display: 'flex'"][style*="alignItems: 'center'"][style*="gap: '24px'"] p {
+    font-size: 11px !important;
+  }
+
+  /* Change Password / Privacy Settings labels */
+  .dashboard-card button[style*="justifyContent: 'space-between'"] span:first-child {
+    font-size: 13px !important;
+  }
+
+  /* Privacy item titles and descriptions */
+  .dashboard-privacy-item h4 {
+    font-size: 13px !important;
+  }
+
+  .dashboard-privacy-item p {
+    font-size: 10px !important;
+  }
+}
+
+@media (max-width: 450px) {
+  /* Even smaller text */
+  .dashboard-card div[style*="justifyContent: 'space-between'"] h3 {
+    font-size: 14px !important;
+  }
+
+  .dashboard-card label[style*="display: 'block'"],
+  .dashboard-form-group label {
+    font-size: 10px !important;
+  }
+
+  .dashboard-card input[type="text"],
+  .dashboard-card input[type="email"],
+  .dashboard-card input[type="password"],
+  .dashboard-input {
+    font-size: 12px !important;
+    padding: 9px !important;
+  }
+
+  .dashboard-card button {
+    font-size: 11px !important;
+    padding: 10px !important;
+  }
+
+  .dashboard-card div[style*="display: 'flex'"][style*="alignItems: 'center'"][style*="gap: '24px'"] h4 {
+    font-size: 13px !important;
+  }
+
+  .dashboard-card div[style*="display: 'flex'"][style*="alignItems: 'center'"][style*="gap: '24px'"] p {
+    font-size: 10px !important;
+  }
+
+  .dashboard-card button[style*="justifyContent: 'space-between'"] span:first-child {
+    font-size: 12px !important;
+  }
+
+  .dashboard-privacy-item h4 {
+    font-size: 12px !important;
+  }
+
+  .dashboard-privacy-item p {
+    font-size: 9px !important;
+  }
+}
+
+@media (max-width: 370px) {
+  /* Extra small text */
+  .dashboard-card div[style*="justifyContent: 'space-between'"] h3 {
+    font-size: 13px !important;
+  }
+
+  .dashboard-card label[style*="display: 'block'"],
+  .dashboard-form-group label {
+    font-size: 9px !important;
+  }
+
+  .dashboard-card input[type="text"],
+  .dashboard-card input[type="email"],
+  .dashboard-card input[type="password"],
+  .dashboard-input {
+    font-size: 11px !important;
+    padding: 8px !important;
+  }
+
+  .dashboard-card button {
+    font-size: 10px !important;
+    padding: 9px !important;
+  }
+
+  .dashboard-card div[style*="display: 'flex'"][style*="alignItems: 'center'"][style*="gap: '24px'"] h4 {
+    font-size: 12px !important;
+  }
+
+  .dashboard-card div[style*="display: 'flex'"][style*="alignItems: 'center'"][style*="gap: '24px'"] p {
+    font-size: 9px !important;
+  }
+
+  .dashboard-card button[style*="justifyContent: 'space-between'"] span:first-child {
+    font-size: 11px !important;
+  }
+
+  .dashboard-privacy-item h4 {
+    font-size: 11px !important;
+  }
+
+  .dashboard-privacy-item p {
+    font-size: 8px !important;
+  }
+}

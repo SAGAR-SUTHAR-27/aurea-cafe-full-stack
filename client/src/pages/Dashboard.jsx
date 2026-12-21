@@ -652,9 +652,8 @@ const Dashboard = () => {
                       alignItems: 'center',
                       marginBottom: '24px'
                     }}>
-                      <h3 style={{
+                      <h3 className='tex' style={{
                         color: 'var(--color-clay)',
-                        fontSize: '20px',
                         fontWeight: '500',
                         margin: 0,
                         display: 'flex',

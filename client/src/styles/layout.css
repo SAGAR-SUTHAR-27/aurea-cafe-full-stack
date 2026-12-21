@@ -1098,7 +1098,15 @@ justify-self: center;
     gap: 20px !important;
   }
 }
+.tex{
+  font-size: 20px;
+}
+@media (max-width: 450px) {
+.tex{
+  font-size: 16px;
+}
 
+}
 /* Contact Page Map - Fix right side gap on screens 830px and below */
 @media (max-width: 830px) {
   /* Remove right padding/margin from map container */
@@ -1142,5 +1150,286 @@ justify-self: center;
 
   .hours-card {
     padding: 20px !important;
+  }
+}
+
+/* Login Page - Email and Password Responsive Fixes */
+
+/* Login page container responsive */
+@media (max-width: 768px) {
+  /* Login container padding */
+  div[style*="padding: '100px 20px 60px'"] {
+    padding: 80px 16px 40px 16px !important;
+  }
+
+  /* Login card */
+  div[style*="padding: '40px'"][style*="borderRadius: '16px'"] {
+    padding: 28px !important;
+  }
+
+  /* Header */
+  div[style*="textAlign: 'center'"][style*="marginBottom: '40px'"] h1 {
+    font-size: 32px !important;
+  }
+
+  div[style*="textAlign: 'center'"][style*="marginBottom: '40px'"] p {
+    font-size: 14px !important;
+  }
+
+  /* Form labels */
+  label[style*="fontSize: '13px'"] {
+    font-size: 12px !important;
+  }
+
+  /* Email and Password inputs */
+  input[type="email"],
+  input[type="password"] {
+    padding: 12px 14px 12px 42px !important;
+    font-size: 14px !important;
+  }
+
+  /* Icons in inputs */
+  input[type="email"] + svg,
+  input[type="password"] + svg {
+    left: 14px !important;
+  }
+
+  /* Submit button */
+  button[type="submit"] {
+    padding: 14px !important;
+    font-size: 14px !important;
+  }
+
+  /* Retro corners */
+  div[style*="padding: '40px'"] > img {
+    width: 60px !important;
+    height: 60px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  /* More compact on mobile */
+  div[style*="padding: '100px 20px 60px'"] {
+    padding: 70px 14px 30px 14px !important;
+  }
+
+  div[style*="padding: '40px'"][style*="borderRadius: '16px'"] {
+    padding: 24px !important;
+    border-radius: 12px !important;
+  }
+
+  /* Header adjustments */
+  div[style*="textAlign: 'center'"][style*="marginTop:'80px'"] {
+    margin-top: 60px !important;
+    margin-bottom: 32px !important;
+  }
+
+  div[style*="textAlign: 'center'"][style*="marginBottom: '40px'"] h1 {
+    font-size: 28px !important;
+    margin-bottom: 10px !important;
+  }
+
+  div[style*="textAlign: 'center'"][style*="marginBottom: '40px'"] p {
+    font-size: 13px !important;
+  }
+
+  /* Decoration image */
+  div[style*="textAlign: 'center'"] img[alt="Decoration"] {
+    width: 80px !important;
+    margin-bottom: 20px !important;
+  }
+
+  /* Form labels smaller */
+  label[style*="fontSize: '13px'"] {
+    font-size: 11px !important;
+    margin-bottom: 6px !important;
+  }
+
+  /* Email and Password inputs */
+  input[type="email"],
+  input[type="password"] {
+    padding: 11px 12px 11px 40px !important;
+    font-size: 13px !important;
+  }
+
+  /* Icons smaller */
+  div[style*="position: 'relative'"] > svg {
+    width: 16px !important;
+    height: 16px !important;
+    left: 12px !important;
+  }
+
+  /* Form margins */
+  div[style*="marginBottom: '20px'"] {
+    margin-bottom: 16px !important;
+  }
+
+  div[style*="marginBottom: '28px'"] {
+    margin-bottom: 20px !important;
+  }
+
+  /* Submit button */
+  button[type="submit"] {
+    padding: 13px !important;
+    font-size: 13px !important;
+  }
+
+  /* Sign up link section */
+  div[style*="marginTop: '28px'"] {
+    margin-top: 24px !important;
+    padding-top: 20px !important;
+  }
+
+  div[style*="marginTop: '28px'"] p {
+    font-size: 13px !important;
+  }
+
+  /* Retro corners */
+  div[style*="padding: '40px'"] > img {
+    width: 50px !important;
+    height: 50px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Small mobile */
+  div[style*="padding: '100px 20px 60px'"] {
+    padding: 60px 12px 24px 12px !important;
+  }
+
+  div[style*="padding: '40px'"][style*="borderRadius: '16px'"] {
+    padding: 20px !important;
+  }
+
+  /* Header */
+  div[style*="textAlign: 'center'"][style*="marginTop:'80px'"] {
+    margin-top: 50px !important;
+    margin-bottom: 28px !important;
+  }
+
+  div[style*="textAlign: 'center'"][style*="marginBottom: '40px'"] h1 {
+    font-size: 24px !important;
+  }
+
+  div[style*="textAlign: 'center'"][style*="marginBottom: '40px'"] p {
+    font-size: 12px !important;
+  }
+
+  /* Decoration image */
+  div[style*="textAlign: 'center'"] img[alt="Decoration"] {
+    width: 70px !important;
+    margin-bottom: 16px !important;
+  }
+
+  /* Form labels */
+  label[style*="fontSize: '13px'"] {
+    font-size: 10px !important;
+  }
+
+  /* Email and Password inputs */
+  input[type="email"],
+  input[type="password"] {
+    padding: 10px 11px 10px 38px !important;
+    font-size: 12px !important;
+  }
+
+  /* Icons */
+  div[style*="position: 'relative'"] > svg {
+    width: 15px !important;
+    height: 15px !important;
+    left: 11px !important;
+  }
+
+  /* Submit button */
+  button[type="submit"] {
+    padding: 12px !important;
+    font-size: 12px !important;
+  }
+
+  /* Sign up section */
+  div[style*="marginTop: '28px'"] {
+    margin-top: 20px !important;
+    padding-top: 18px !important;
+  }
+
+  div[style*="marginTop: '28px'"] p {
+    font-size: 12px !important;
+  }
+
+  /* Retro corners */
+  div[style*="padding: '40px'"] > img {
+    width: 45px !important;
+    height: 45px !important;
+  }
+
+  /* Error message */
+  div[style*="background: 'rgba(255, 107, 107, 0.1)'"] {
+    padding: 12px 14px !important;
+    font-size: 12px !important;
+  }
+}
+
+@media (max-width: 370px) {
+  /* Extra small screens */
+  div[style*="padding: '100px 20px 60px'"] {
+    padding: 50px 10px 20px 10px !important;
+  }
+
+  div[style*="padding: '40px'"][style*="borderRadius: '16px'"] {
+    padding: 16px !important;
+  }
+
+  /* Header */
+  div[style*="textAlign: 'center'"][style*="marginTop:'80px'"] {
+    margin-top: 40px !important;
+    margin-bottom: 24px !important;
+  }
+
+  div[style*="textAlign: 'center'"][style*="marginBottom: '40px'"] h1 {
+    font-size: 22px !important;
+  }
+
+  div[style*="textAlign: 'center'"][style*="marginBottom: '40px'"] p {
+    font-size: 11px !important;
+  }
+
+  /* Decoration image */
+  div[style*="textAlign: 'center'"] img[alt="Decoration"] {
+    width: 60px !important;
+  }
+
+  /* Form labels */
+  label[style*="fontSize: '13px'"] {
+    font-size: 9px !important;
+  }
+
+  /* Email and Password inputs */
+  input[type="email"],
+  input[type="password"] {
+    padding: 9px 10px 9px 36px !important;
+    font-size: 11px !important;
+  }
+
+  /* Icons */
+  div[style*="position: 'relative'"] > svg {
+    width: 14px !important;
+    height: 14px !important;
+    left: 10px !important;
+  }
+
+  /* Submit button */
+  button[type="submit"] {
+    padding: 11px !important;
+    font-size: 11px !important;
+  }
+
+  /* Sign up section */
+  div[style*="marginTop: '28px'"] p {
+    font-size: 11px !important;
+  }
+
+  /* Hide retro corners on very small screens */
+  div[style*="padding: '40px'"] > img {
+    display: none !important;
   }
 }
