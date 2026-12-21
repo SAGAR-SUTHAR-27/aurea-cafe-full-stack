@@ -1099,3 +1099,438 @@
     font-size: 13px !important;
   }
 }
+
+/* Account Settings Section - Proper Responsive Design */
+
+/* Settings sections container */
+.dashboard-card div[style*="display: 'grid'"][style*="gap: '24px'"] {
+  display: grid !important;
+  gap: 24px !important;
+}
+
+/* Settings section boxes */
+.dashboard-card div[style*="display: 'grid'"][style*="gap: '24px'"] > div {
+  padding: 28px !important;
+}
+
+@media (max-width: 768px) {
+  /* Reduce padding on settings sections */
+  .dashboard-card div[style*="display: 'grid'"][style*="gap: '24px'"] > div {
+    padding: 20px !important;
+  }
+
+  /* Settings section headers */
+  .dashboard-card div[style*="display: 'grid'"][style*="gap: '24px'"] h3 {
+    font-size: 18px !important;
+  }
+
+  /* Photo upload section */
+  .dashboard-profile-photo-section {
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+
+  /* Profile photo preview */
+  .dashboard-profile-photo-preview {
+    margin-bottom: 16px !important;
+  }
+
+  /* Form inputs */
+  .dashboard-input {
+    font-size: 15px !important;
+    padding: 12px !important;
+  }
+
+  /* Buttons */
+  .dashboard-btn {
+    padding: 12px 20px !important;
+    font-size: 14px !important;
+  }
+
+  /* Privacy items */
+  .dashboard-privacy-item {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+  }
+
+  .dashboard-privacy-item > div:first-child {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 600px) {
+  /* More compact on mobile */
+  .dashboard-card div[style*="display: 'grid'"][style*="gap: '24px'"] {
+    gap: 16px !important;
+  }
+
+  .dashboard-card div[style*="display: 'grid'"][style*="gap: '24px'"] > div {
+    padding: 16px !important;
+  }
+
+  /* Section headers - stack icon and text */
+  .dashboard-card div[style*="justifyContent: 'space-between'"] {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+  }
+
+  .dashboard-card div[style*="justifyContent: 'space-between'"] h3 {
+    font-size: 17px !important;
+    margin-bottom: 0 !important;
+  }
+
+  /* Buttons full width */
+  .dashboard-card div[style*="display: 'grid'"][style*="gap: '24px'"] button {
+    width: 100% !important;
+    justify-content: center !important;
+  }
+
+  /* Form groups */
+  .dashboard-form-group {
+    margin-bottom: 16px !important;
+  }
+
+  /* Labels */
+  .dashboard-form-group label {
+    font-size: 13px !important;
+  }
+
+  /* Profile photo section */
+  .dashboard-profile-photo-section > div:last-child {
+    width: 100% !important;
+  }
+
+  /* Change Password / Privacy Settings expandable buttons */
+  div[style*="display: 'flex'"][style*="alignItems: 'center'"][style*="justifyContent: 'space-between'"] {
+    padding: 14px 16px !important;
+  }
+
+  /* Expandable forms */
+  .dashboard-expandable-form,
+  .dashboard-expandable-form-closing {
+    padding: 16px !important;
+  }
+
+  /* Privacy item toggle section */
+  .dashboard-privacy-item label {
+    width: 50px !important;
+    height: 22px !important;
+  }
+
+  .dashboard-toggle-knob {
+    width: 16px !important;
+    height: 16px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Extra compact on small mobile */
+  .dashboard-card div[style*="display: 'grid'"][style*="gap: '24px'"] > div {
+    padding: 14px !important;
+  }
+
+  .dashboard-card div[style*="justifyContent: 'space-between'"] h3 {
+    font-size: 16px !important;
+    gap: 8px !important;
+  }
+
+  .dashboard-card div[style*="justifyContent: 'space-between'"] h3 svg {
+    width: 18px !important;
+    height: 18px !important;
+  }
+
+  .dashboard-input {
+    font-size: 14px !important;
+    padding: 11px !important;
+  }
+
+  .dashboard-btn {
+    padding: 11px 18px !important;
+    font-size: 13px !important;
+  }
+
+  /* Profile photo */
+  .dashboard-profile-photo-preview {
+    width: 90px !important;
+    height: 90px !important;
+  }
+
+  /* Expandable forms */
+  .dashboard-expandable-form,
+  .dashboard-expandable-form-closing {
+    padding: 14px !important;
+  }
+
+  /* Privacy items */
+  .dashboard-privacy-item {
+    padding: 12px 0 !important;
+  }
+
+  .dashboard-privacy-item h4 {
+    font-size: 15px !important;
+  }
+
+  .dashboard-privacy-item p {
+    font-size: 11px !important;
+  }
+}
+
+@media (max-width: 370px) {
+  /* Extra small screens */
+  .dashboard-card div[style*="display: 'grid'"][style*="gap: '24px'"] > div {
+    padding: 12px !important;
+  }
+
+  .dashboard-card div[style*="justifyContent: 'space-between'"] h3 {
+    font-size: 15px !important;
+  }
+
+  .dashboard-input {
+    font-size: 13px !important;
+    padding: 10px !important;
+  }
+
+  .dashboard-btn {
+    padding: 10px 16px !important;
+    font-size: 12px !important;
+  }
+
+  .dashboard-profile-photo-preview {
+    width: 80px !important;
+    height: 80px !important;
+  }
+
+  .dashboard-expandable-form,
+  .dashboard-expandable-form-closing {
+    padding: 12px !important;
+  }
+
+  .dashboard-privacy-item h4 {
+    font-size: 14px !important;
+  }
+
+  .dashboard-privacy-item p {
+    font-size: 10px !important;
+  }
+}
+
+/* Profile Settings - Specific fixes for 450px and below */
+@media (max-width: 450px) {
+  /* Profile Settings section */
+  .dashboard-card div[style*="padding: '28px'"] {
+    padding: 14px !important;
+  }
+
+  /* Section header - Edit button on new line */
+  .dashboard-card div[style*="justifyContent: 'space-between'"][style*="alignItems: 'center'"] {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+  }
+
+  .dashboard-card div[style*="justifyContent: 'space-between'"] > h3 {
+    width: 100% !important;
+    font-size: 16px !important;
+  }
+
+  .dashboard-card div[style*="justifyContent: 'space-between'"] > button {
+    width: 100% !important;
+  }
+
+  /* Profile photo section - vertical stack */
+  div[style*="display: 'flex'"][style*="alignItems: 'center'"][style*="gap: '24px'"] {
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 16px !important;
+  }
+
+  /* Profile photo preview */
+  div[style*="width: '100px'"][style*="height: '100px'"] {
+    width: 90px !important;
+    height: 90px !important;
+  }
+
+  /* Photo upload section text */
+  div[style*="display: 'flex'"][style*="alignItems: 'center'"][style*="gap: '24px'"] > div {
+    width: 100% !important;
+  }
+
+  /* Form grid - single column */
+  div[style*="display: 'grid'"][style*="gridTemplateColumns: 'repeat(2, 1fr)'"] {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+
+  /* Form labels */
+  label[style*="display: 'block'"] {
+    font-size: 12px !important;
+    margin-bottom: 6px !important;
+  }
+
+  /* Form inputs */
+  input[style*="width: '100%'"][style*="padding: '12px'"],
+  input[type="text"],
+  input[type="email"],
+  input[type="password"] {
+    padding: 11px !important;
+    font-size: 14px !important;
+  }
+
+  /* Action buttons container */
+  div[style*="display: 'flex'"][style*="gap: '12px'"][style*="marginTop: '16px'"] {
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
+
+  div[style*="display: 'flex'"][style*="gap: '12px'"][style*="marginTop: '16px'"] button {
+    width: 100% !important;
+    padding: 12px !important;
+    font-size: 14px !important;
+  }
+
+  /* Change Password button */
+  button[style*="display: 'flex'"][style*="justifyContent: 'space-between'"] {
+    padding: 12px 14px !important;
+    font-size: 14px !important;
+  }
+
+  /* Change Password form */
+  .dashboard-expandable-form,
+  .dashboard-expandable-form-closing {
+    padding: 14px !important;
+  }
+
+  .dashboard-expandable-form input {
+    padding: 11px !important;
+    font-size: 14px !important;
+  }
+
+  .dashboard-expandable-form button {
+    padding: 12px !important;
+    font-size: 14px !important;
+  }
+
+  /* Privacy & Security section */
+  div[style*="marginTop: '32px'"] {
+    margin-top: 20px !important;
+  }
+
+  /* Privacy Settings button */
+  button[style*="background: 'rgba(0, 0, 0, 0.2)'"] {
+    padding: 12px 14px !important;
+  }
+
+  /* Privacy items */
+  .dashboard-privacy-item {
+    padding: 12px 0 !important;
+  }
+
+  .dashboard-privacy-item > div:first-child h4 {
+    font-size: 14px !important;
+  }
+
+  .dashboard-privacy-item > div:first-child p {
+    font-size: 11px !important;
+  }
+
+  /* Toggle switches */
+  .dashboard-privacy-item label[style*="position: 'relative'"] {
+    width: 48px !important;
+    height: 22px !important;
+  }
+
+  .dashboard-toggle-knob {
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+  /* Save buttons */
+  button[style*="width: '100%'"][style*="padding: '14px'"] {
+    padding: 12px !important;
+    font-size: 14px !important;
+  }
+}
+
+@media (max-width: 400px) {
+  /* Even more compact */
+  .dashboard-card div[style*="padding: '28px'"] {
+    padding: 12px !important;
+  }
+
+  div[style*="width: '100px'"][style*="height: '100px'"] {
+    width: 80px !important;
+    height: 80px !important;
+  }
+
+  .dashboard-card div[style*="justifyContent: 'space-between'"] > h3 {
+    font-size: 15px !important;
+  }
+
+  label[style*="display: 'block'"] {
+    font-size: 11px !important;
+  }
+
+  input[style*="width: '100%'"][style*="padding: '12px'"],
+  input[type="text"],
+  input[type="email"],
+  input[type="password"] {
+    padding: 10px !important;
+    font-size: 13px !important;
+  }
+
+  div[style*="display: 'flex'"][style*="gap: '12px'"][style*="marginTop: '16px'"] button {
+    padding: 11px !important;
+    font-size: 13px !important;
+  }
+
+  .dashboard-privacy-item > div:first-child h4 {
+    font-size: 13px !important;
+  }
+
+  .dashboard-privacy-item > div:first-child p {
+    font-size: 10px !important;
+  }
+}
+
+@media (max-width: 370px) {
+  /* Extra small */
+  .dashboard-card div[style*="padding: '28px'"] {
+    padding: 10px !important;
+  }
+
+  div[style*="width: '100px'"][style*="height: '100px'"] {
+    width: 70px !important;
+    height: 70px !important;
+  }
+
+  .dashboard-card div[style*="justifyContent: 'space-between'"] > h3 {
+    font-size: 14px !important;
+  }
+
+  .dashboard-card div[style*="justifyContent: 'space-between'"] > h3 svg {
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+  input[style*="width: '100%'"][style*="padding: '12px'"],
+  input[type="text"],
+  input[type="email"],
+  input[type="password"] {
+    padding: 9px !important;
+    font-size: 12px !important;
+  }
+
+  div[style*="display: 'flex'"][style*="gap: '12px'"][style*="marginTop: '16px'"] button {
+    padding: 10px !important;
+    font-size: 12px !important;
+  }
+
+  button[style*="display: 'flex'"][style*="justifyContent: 'space-between'"] {
+    padding: 10px 12px !important;
+    font-size: 12px !important;
+  }
+}
