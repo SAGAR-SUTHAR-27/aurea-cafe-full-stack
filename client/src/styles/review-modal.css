@@ -1,0 +1,240 @@
+/* Review Modal Styles */
+
+.review-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+  animation: fadeIn 0.3s ease;
+}
+
+.review-modal {
+  background: rgba(18, 13, 9, 0.95);
+  border: 2px solid rgba(231, 220, 199, 0.2);
+  border-radius: 16px;
+  max-width: 540px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  animation: slideUp 0.3s ease;
+  backdrop-filter: blur(20px);
+}
+
+.review-modal-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  color: rgba(231, 220, 199, 0.6);
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+
+.review-modal-close:hover {
+  background: rgba(201, 187, 160, 0.1);
+  color: var(--color-clay);
+}
+
+.review-modal-header {
+  padding: 32px 32px 24px;
+  border-bottom: 1px solid rgba(201, 187, 160, 0.1);
+}
+
+.review-modal-header h2 {
+  color: var(--color-clay);
+  font-size: 28px;
+  font-weight: 400;
+  margin: 0 0 8px 0;
+}
+
+.review-modal-header p {
+  color: rgba(231, 220, 199, 0.7);
+  font-size: 16px;
+  margin: 0;
+}
+
+.review-modal-form {
+  padding: 32px;
+}
+
+.review-modal-error {
+  padding: 14px 18px;
+  background: rgba(255, 107, 107, 0.1);
+  border: 1px solid rgba(255, 107, 107, 0.3);
+  border-radius: 8px;
+  color: #ff6b6b;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.review-rating-section {
+  margin-bottom: 28px;
+}
+
+.review-rating-section label {
+  display: block;
+  color: var(--color-clay);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  letter-spacing: 0.5px;
+}
+
+.review-stars {
+  display: flex;
+  gap: 8px;
+}
+
+.review-star-btn {
+  background: transparent;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.review-star-btn:hover {
+  transform: scale(1.1);
+}
+
+.review-comment-section {
+  margin-bottom: 28px;
+}
+
+.review-comment-section label {
+  display: block;
+  color: var(--color-clay);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.review-comment-section textarea {
+  width: 100%;
+  padding: 14px 16px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(201, 187, 160, 0.2);
+  border-radius: 8px;
+  color: #ffffff;
+  font-family: var(--font-secondary);
+  font-size: 15px;
+  line-height: 1.6;
+  resize: vertical;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.review-comment-section textarea:focus {
+  border-color: var(--color-clay);
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.review-comment-section textarea::placeholder {
+  color: rgba(231, 220, 199, 0.4);
+}
+
+.review-modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.review-btn {
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-family: var(--font-secondary);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.review-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.review-btn-primary {
+  background: var(--color-clay);
+  color: var(--color-ink);
+}
+
+.review-btn-primary:hover:not(:disabled) {
+  background: var(--color-clay-light);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(201, 187, 160, 0.3);
+}
+
+.review-btn-secondary {
+  background: transparent;
+  color: rgba(231, 220, 199, 0.7);
+  border: 1px solid rgba(201, 187, 160, 0.3);
+}
+
+.review-btn-secondary:hover:not(:disabled) {
+  background: rgba(201, 187, 160, 0.1);
+  border-color: var(--color-clay);
+  color: var(--color-clay);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .review-modal {
+    margin: 0;
+    border-radius: 16px 16px 0 0;
+    max-height: 95vh;
+  }
+  
+  .review-modal-header {
+    padding: 24px 20px 20px;
+  }
+  
+  .review-modal-header h2 {
+    font-size: 24px;
+  }
+  
+  .review-modal-form {
+    padding: 24px 20px;
+  }
+  
+  .review-stars {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,217 @@
+/* ═══════════════════════════════════════════════════════════════════
+   AUREA CAFE — DESIGN SYSTEM & DESIGN TOKENS
+   Production-Ready Design Foundation
+   ═══════════════════════════════════════════════════════════════════ */
+
+:root {
+  /* ══════════ COLOR PALETTE ══════════ */
+  
+  /* Primary Colors */
+  --color-clay: #c9bba0;
+  --color-clay-light: #d4c5a8;
+  --color-clay-dark: #b8a98f;
+  
+  --color-travertine: #e7dcc7;
+  --color-travertine-dim: rgba(231, 220, 199, 0.8);
+  --color-travertine-faint: rgba(231, 220, 199, 0.4);
+  
+  /* Neutrals */
+  --color-ink: #120d09;
+  --color-walnut: #18120d;
+  --color-walnut-deep: #0d0a08;
+  
+  --color-white: #ffffff;
+  --color-white-soft: rgba(255, 255, 255, 0.95);
+  --color-white-dim: rgba(255, 255, 255, 0.7);
+  --color-white-faint: rgba(255, 255, 255, 0.4);
+  
+  /* Accent Colors */
+  --color-copper: #c1592f;
+  --color-copper-light: rgba(193, 89, 47, 0.2);
+  
+  /* Semantic Colors */
+  --color-success: #51cf66;
+  --color-success-bg: rgba(81, 207, 102, 0.1);
+  
+  --color-error: #ff6b6b;
+  --color-error-bg: rgba(255, 107, 107, 0.1);
+  
+  --color-warning: #ffd43b;
+  --color-warning-bg: rgba(255, 212, 59, 0.1);
+  
+  --color-info: #74c0fc;
+  --color-info-bg: rgba(116, 192, 252, 0.1);
+  
+  /* ══════════ SPACING SCALE ══════════ */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+  
+  /* ══════════ TYPOGRAPHY ══════════ */
+  
+  /* Font Families */
+  --font-primary: 'Playfair Display', Georgia, serif;
+  --font-secondary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Fira Code', 'Courier New', monospace;
+  
+  /* Font Sizes */
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.125rem;   /* 18px */
+  --text-xl: 1.25rem;    /* 20px */
+  --text-2xl: 1.5rem;    /* 24px */
+  --text-3xl: 1.875rem;  /* 30px */
+  --text-4xl: 2.25rem;   /* 36px */
+  --text-5xl: 3rem;      /* 48px */
+  --text-6xl: 3.75rem;   /* 60px */
+  
+  /* Font Weights */
+  --font-light: 300;
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  
+  /* Line Heights */
+  --leading-none: 1;
+  --leading-tight: 1.25;
+  --leading-snug: 1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+  --leading-loose: 2;
+  
+  /* Letter Spacing */
+  --tracking-tighter: -0.05em;
+  --tracking-tight: -0.025em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.025em;
+  --tracking-wider: 0.05em;
+  --tracking-widest: 0.1em;
+  
+  /* ══════════ BORDER RADIUS ══════════ */
+  --radius-sm: 4px;
+  --radius-base: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  
+  /* ══════════ SHADOWS ══════════ */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-base: 0 4px 8px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 8px 16px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.2);
+  --shadow-xl: 0 20px 40px rgba(0, 0, 0, 0.25);
+  --shadow-2xl: 0 32px 64px rgba(0, 0, 0, 0.3);
+  
+  --shadow-clay: 0 8px 20px rgba(201, 187, 160, 0.3);
+  --shadow-copper: 0 8px 20px rgba(193, 89, 47, 0.3);
+  
+  /* ══════════ TRANSITIONS ══════════ */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+  
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* ══════════ Z-INDEX LAYERS ══════════ */
+  --z-base: 1;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-popover: 600;
+  --z-tooltip: 700;
+  
+  /* ══════════ LAYOUT ══════════ */
+  --container-max-width: 1280px;
+  --container-padding: var(--space-6);
+  
+  --navbar-height: 80px;
+  --footer-height: auto;
+  
+  /* ══════════ BREAKPOINTS (for reference) ══════════ */
+  /* sm: 640px */
+  /* md: 768px */
+  /* lg: 1024px */
+  /* xl: 1280px */
+  /* 2xl: 1536px */
+  
+  /* ══════════ BACKDROP & OVERLAYS ══════════ */
+  --backdrop-blur: blur(20px);
+  --overlay-dark: rgba(0, 0, 0, 0.6);
+  --overlay-light: rgba(255, 255, 255, 0.1);
+  
+  /* ══════════ GLASS MORPHISM ══════════ */
+  --glass-bg: rgba(18, 13, 9, 0.6);
+  --glass-border: rgba(231, 220, 199, 0.15);
+  --glass-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* ══════════ DARK MODE OVERRIDES ══════════ */
+/* Already optimized for dark theme - no overrides needed */
+
+/* ══════════ UTILITY: Focus Visible ══════════ */
+*:focus-visible {
+  outline: 2px solid var(--color-clay);
+  outline-offset: 2px;
+}
+
+/* ══════════ UTILITY: Selection ══════════ */
+::selection {
+  background-color: var(--color-clay);
+  color: var(--color-ink);
+}
+
+/* ══════════ UTILITY: Scrollbar ══════════ */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-walnut);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-clay-dark);
+  border-radius: var(--radius-full);
+  border: 2px solid var(--color-walnut);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-clay);
+}
+
+/* ══════════ UTILITY: Smooth Scroll ══════════ */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
