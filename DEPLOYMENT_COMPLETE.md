@@ -1,7 +1,7 @@
 # ✅ Aurea Cafe - Deployment Complete!
 
 ## 🌐 Live URLs
-- **Frontend**: https://client-nine-psi-91.vercel.app
+- **Frontend**: https://client-two-nu-29.vercel.app
 - **Backend**: https://server-orpin-three-124nmq1lz6.vercel.app
 
 ## ⚠️ IMPORTANT: Complete These Steps Now
@@ -21,6 +21,17 @@ Then redeploy:
 cd client
 vercel --prod
 ```
+
+### IMPORTANT: Set Root Directory for GitHub Deployments
+Since your GitHub repo has both frontend and backend:
+
+1. Go to: https://vercel.com/sagar-suthar-27s-projects/client/settings/general
+2. Scroll to **Root Directory** section
+3. Click **Edit**
+4. Enter: `client`
+5. Click **Save**
+
+This ensures GitHub deployments build from the correct folder.
 
 ### 2. Set Up Database (Vercel Postgres)
 **Go to**: https://vercel.com/sagar-suthar-27s-projects/server
@@ -50,7 +61,7 @@ After creating the database, Vercel will show you the connection strings.
   - **Environment**: Production, Preview, Development
 
 - **Name**: `CLIENT_URL`
-  - **Value**: `https://client-nine-psi-91.vercel.app`
+  - **Value**: `https://client-two-nu-29.vercel.app`
   - **Environment**: Production, Preview, Development
 
 ### 4. Run Database Migrations
@@ -69,7 +80,7 @@ This will:
 - Redeploy the backend with database connection
 
 ### 5. Test Your Website
-Visit https://client-nine-psi-91.vercel.app and test:
+Visit https://client-two-nu-29.vercel.app and test:
 - ✅ Home page loads
 - ✅ Menu page shows items
 - ✅ Gallery displays images
