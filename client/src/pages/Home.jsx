@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { apiUrl } from '../utils/api';
 import { ArrowRight, Star } from 'lucide-react';
 import { useEffect, useState, useRef } from 'react';
 import decorationImg from '../assets/decoration-cropped.png';
@@ -51,7 +52,7 @@ const Home = () => {
     // Fetch menu categories
     const fetchMenu = async () => {
       try {
-        const res = await fetch('http://localhost:5000/api/menu');
+        const res = await fetch(apiUrl('/api/menu'));
         const data = await res.json();
         setMenuCategories(data);
         if (data.length > 0) {

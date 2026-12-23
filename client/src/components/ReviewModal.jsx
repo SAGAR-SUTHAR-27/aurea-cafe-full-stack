@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { X, Star } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import { apiUrl } from '../utils/api';
 import '../styles/review-modal.css';
 
 const ReviewModal = ({ menuItem, onClose, onSuccess }) => {
@@ -23,7 +24,7 @@ const ReviewModal = ({ menuItem, onClose, onSuccess }) => {
     setError('');
     
     try {
-      const res = await fetch(`http://localhost:5000/api/reviews/menu/${menuItem.id}`, {
+      const res = await fetch(apiUrl(`/api/reviews/menu/${menuItem.id}`), {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

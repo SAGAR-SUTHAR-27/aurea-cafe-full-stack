@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { apiUrl } from '../utils/api';
 import { MapPin, Phone, Mail, Send, Clock, MessageCircle } from 'lucide-react';
 import decorationImg from '../assets/decoration-cropped.png';
 import latteImg from '../assets/aurea-bg-latte.png';
@@ -45,7 +46,7 @@ const Contact = () => {
     setStatus({ loading: true, success: false, error: '' });
 
     try {
-      const res = await fetch('http://localhost:5000/api/contact', {
+      const res = await fetch(apiUrl('/api/contact'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData)

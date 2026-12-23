@@ -1,6 +1,7 @@
 import { useState, useEffect, useMemo } from 'react';
 import { Heart, Search, X, LayoutGrid, List, Sparkles } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import { apiUrl } from '../utils/api';
 import '../styles/menu-page.css';
 import decorationImg from '../assets/decoration-cropped.png';
 import latteImg from '../assets/aurea-bg-latte.png';
@@ -27,7 +28,7 @@ const Menu = () => {
 
   const fetchMenu = async () => {
     try {
-      const res = await fetch('http://localhost:5000/api/menu');
+      const res = await fetch(apiUrl('/api/menu'));
       const data = await res.json();
       setCategories(Array.isArray(data) ? data : []);
     } catch (error) {
@@ -48,7 +49,7 @@ const Menu = () => {
     }
 
     try {
-      const res = await fetch(`http://localhost:5000/api/menu/${menuItemId}/like`, {
+      const res = await fetch(apiUrl(`/api/menu/${menuItemId}/like`), {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`

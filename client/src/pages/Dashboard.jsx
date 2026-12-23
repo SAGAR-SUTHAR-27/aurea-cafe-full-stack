@@ -1,4 +1,5 @@
 import { useAuth } from '../context/AuthContext';
+import { apiUrl } from '../utils/api';
 import { User, Heart, Star, Settings, LogOut, Coffee, Mail, Shield, TrendingUp, Award, Clock, ExternalLink, Camera, Lock, Eye, EyeOff } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import decorationImg from '../assets/decoration-cropped.png';
@@ -70,7 +71,7 @@ const Dashboard = () => {
   const fetchFavorites = async () => {
     setLoading(true);
     try {
-      const res = await fetch('http://localhost:5000/api/menu');
+      const res = await fetch(apiUrl('/api/menu'));
       const categories = await res.json();
       
       // Flatten all menu items and filter for liked items
@@ -109,7 +110,7 @@ const Dashboard = () => {
 
   const removeFavorite = async (menuItemId) => {
     try {
-      const res = await fetch(`http://localhost:5000/api/menu/${menuItemId}/like`, {
+      const res = await fetch(apiUrl(`/api/menu/${menuItemId}/like`), {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`
@@ -146,7 +147,7 @@ const Dashboard = () => {
   const handleSaveProfile = async () => {
     setSaving(true);
     try {
-      const res = await fetch('http://localhost:5000/api/auth/profile', {
+      const res = await fetch(apiUrl('/api/auth/profile'), {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',
@@ -188,7 +189,7 @@ const Dashboard = () => {
 
     setChangingPassword(true);
     try {
-      const res = await fetch('http://localhost:5000/api/auth/change-password', {
+      const res = await fetch(apiUrl('/api/auth/change-password'), {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',

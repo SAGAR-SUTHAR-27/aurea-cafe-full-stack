@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { Users, FileText, MessageSquare, Image as ImageIcon } from 'lucide-react';
+import { apiUrl } from '../utils/api';
 
 const Admin = () => {
   const { token, user } = useAuth();
@@ -10,7 +11,7 @@ const Admin = () => {
   useEffect(() => {
     const fetchStats = async () => {
       try {
-        const res = await fetch('http://localhost:5000/api/admin/dashboard', {
+        const res = await fetch(apiUrl('/api/admin/dashboard'), {
           headers: { 'Authorization': `Bearer ${token}` }
         });
         if (res.ok) {

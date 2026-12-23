@@ -2,26 +2,11 @@
 
 React + Vite frontend for Aurea Cafe website.
 
-## 🚀 Quick Deploy to Vercel
+## 🚀 Deploy to Vercel
 
-### From this folder:
-
-```bash
-# Install Vercel CLI
-npm install -g vercel
-
-# Login
-vercel login
-
-# Deploy
-vercel --prod
-```
-
-### Environment Variable (in Vercel Dashboard)
-
-```
-VITE_API_URL = https://your-backend.vercel.app
-```
+Deploy the client as a standalone Vercel project with **Root Directory**
+`client`. Configure `VITE_API_URL` with the origin of the separately deployed
+backend. See the root [Vercel deployment guide](../DEPLOY.md).
 
 ## 🛠️ Local Development
 
@@ -45,20 +30,10 @@ Output: `dist/` folder
 
 ## 🌐 Deployment Options
 
-### Option 1: Vercel (Recommended)
+### Option 1: Vercel
 
-**Using Vercel Dashboard:**
-1. Go to [vercel.com](https://vercel.com)
-2. Import this repository
-3. Set Root Directory: `client`
-4. Framework: Vite
-5. Add environment variable: `VITE_API_URL`
-6. Deploy
-
-**Using CLI:**
-```bash
-vercel --prod
-```
+Import the repository, set **Root Directory** to `client`, and set
+`VITE_API_URL` to the backend's deployed origin before deploying.
 
 ### Option 2: Netlify
 
@@ -101,16 +76,6 @@ client/
 - Contact form
 - Dashboard
 - Admin panel
-
-## 🔧 Configuration
-
-Update API URL in:
-1. Environment variable (`.env` or Vercel)
-2. Or hardcode in components
-
-```javascript
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
-```
 
 ## 📄 License
 
