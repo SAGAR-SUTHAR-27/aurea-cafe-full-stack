@@ -1,7 +1,6 @@
 const express = require('express');
 const cors = require('cors');
 const dotenv = require('dotenv');
-const serverless =require('serverless-http')
 
 dotenv.config();
 
@@ -19,12 +18,12 @@ app.use(cors(corsOptions));
 app.use(express.json());
 
 // Routes
-const authRoutes = require('../routes/auth');
-const menuRoutes = require('../routes/menu');
-const galleryRoutes = require('../routes/gallery');
-const contactRoutes = require('../routes/contact');
-const adminRoutes = require('../routes/admin');
-const reviewRoutes = require('../routes/reviews');
+const authRoutes = require('./routes/auth');
+const menuRoutes = require('./routes/menu');
+const galleryRoutes = require('./routes/gallery');
+const contactRoutes = require('./routes/contact');
+const adminRoutes = require('./routes/admin');
+const reviewRoutes = require('./routes/reviews');
 
 app.use('/api/auth', authRoutes);
 app.use('/api/menu', menuRoutes);
@@ -44,9 +43,11 @@ app.get('/', (req, res) => {
 // Serve uploaded static files if needed
 // app.use('/uploads', express.static('uploads'));
 
-// Only listen if not in Vercel serverless environment
-
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`Aurea Cafe API running on port ${PORT}`);
+  });
+}
 
 // Export for Vercel serverless
 module.exports = app;
-module.exports.handler = serverless(app)
