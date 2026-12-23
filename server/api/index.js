@@ -1,6 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 const dotenv = require('dotenv');
+const serverless =require('serverless-http')
 
 dotenv.config();
 
@@ -9,7 +10,7 @@ const PORT = process.env.PORT || 5000;
 
 // CORS configuration for Vercel
 const corsOptions = {
-  origin: process.env.CLIENT_URL || '*',
+  origin: process.env.CLIENT_URL || 'http://localhost:5173/',
   credentials: true,
   optionsSuccessStatus: 200
 };
@@ -18,12 +19,12 @@ app.use(cors(corsOptions));
 app.use(express.json());
 
 // Routes
-const authRoutes = require('./routes/auth');
-const menuRoutes = require('./routes/menu');
-const galleryRoutes = require('./routes/gallery');
-const contactRoutes = require('./routes/contact');
-const adminRoutes = require('./routes/admin');
-const reviewRoutes = require('./routes/reviews');
+const authRoutes = require('../routes/auth');
+const menuRoutes = require('../routes/menu');
+const galleryRoutes = require('../routes/gallery');
+const contactRoutes = require('../routes/contact');
+const adminRoutes = require('../routes/admin');
+const reviewRoutes = require('../routes/reviews');
 
 app.use('/api/auth', authRoutes);
 app.use('/api/menu', menuRoutes);
@@ -44,11 +45,8 @@ app.get('/', (req, res) => {
 // app.use('/uploads', express.static('uploads'));
 
 // Only listen if not in Vercel serverless environment
-if (process.env.NODE_ENV !== 'production') {
-  app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-  });
-}
+
 
 // Export for Vercel serverless
 module.exports = app;
+module.exports.handler = serverless(app)
