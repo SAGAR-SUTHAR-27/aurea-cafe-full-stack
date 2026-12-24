@@ -2,6 +2,7 @@ import { useState, useEffect, useMemo } from 'react';
 import { Heart, Search, X, LayoutGrid, List, Sparkles } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { apiUrl } from '../utils/api';
+import MenuSkeleton from '../components/MenuSkeleton';
 import '../styles/menu-page.css';
 import decorationImg from '../assets/decoration-cropped.png';
 import latteImg from '../assets/aurea-bg-latte.png';
@@ -320,9 +321,7 @@ const Menu = () => {
 
           {/* Loading Indicator */}
           {loading ? (
-            <div style={{ display: 'flex', justifyContent: 'center', padding: '80px 0' }}>
-              <div className="spinner" />
-            </div>
+            <MenuSkeleton count={9} />
           ) : filteredItems.length === 0 ? (
             /* Empty State */
             <div className="menu-empty-state">
