@@ -1740,22 +1740,32 @@ const Dashboard = () => {
                                 setShowPrivacyForm(false);
                                 setClosingPrivacyForm(false);
                               }, 300);
+                              alert('Privacy settings saved successfully!');
                             }}
                             style={{
-                              padding: '10px 20px',
-                              background: 'var(--color-clay)',
+                              width: '100%',
+                              padding: '14px 20px',
+                              background: '#c9bba0',
                               border: 'none',
-                              borderRadius: '6px',
+                              borderRadius: '8px',
                               color: '#120d09',
-                              fontSize: '14px',
+                              fontSize: '15px',
                               fontWeight: '600',
                               cursor: 'pointer',
                               fontFamily: 'var(--font-secondary)',
                               transition: 'all 0.3s ease',
-                              marginTop: '4px'
+                              marginTop: '16px',
+                              textTransform: 'uppercase',
+                              letterSpacing: '0.5px'
                             }}
-                            onMouseEnter={(e) => e.target.style.background = 'var(--color-clay-light)'}
-                            onMouseLeave={(e) => e.target.style.background = 'var(--color-clay)'}
+                            onMouseEnter={(e) => {
+                              e.target.style.background = '#d4c5a8';
+                              e.target.style.transform = 'translateY(-1px)';
+                            }}
+                            onMouseLeave={(e) => {
+                              e.target.style.background = '#c9bba0';
+                              e.target.style.transform = 'translateY(0)';
+                            }}
                           >
                             Save Privacy Settings
                           </button>
