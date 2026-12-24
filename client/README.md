@@ -37,6 +37,15 @@ Import the repository, set **Root Directory** to `client`, and set
 
 ### Option 2: Netlify
 
+Connect the repository to Netlify and deploy the `main` branch. The root
+`netlify.toml` configures the client build and publish directory. Set
+`VITE_API_URL` in the Netlify site's environment variables to the deployed
+backend origin, then trigger a new deploy whenever that value changes.
+
+The `public/_redirects` file keeps client-side routes working on direct visits.
+
+For a one-time manual deploy:
+
 ```bash
 npm run build
 netlify deploy --prod --dir=dist
