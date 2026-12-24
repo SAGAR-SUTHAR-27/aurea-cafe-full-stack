@@ -44,6 +44,9 @@ const Dashboard = () => {
     confirmPassword: ''
   });
   const [changingPassword, setChangingPassword] = useState(false);
+  const [showCurrentPassword, setShowCurrentPassword] = useState(false);
+  const [showNewPassword, setShowNewPassword] = useState(false);
+  const [showConfirmPassword, setShowConfirmPassword] = useState(false);
 
   // Privacy settings state
   const [showPrivacyForm, setShowPrivacyForm] = useState(false);
@@ -1162,23 +1165,52 @@ const Dashboard = () => {
                             }}>
                               Current Password
                             </label>
-                            <input
-                              type="password"
-                              value={passwordData.currentPassword}
-                              onChange={(e) => setPasswordData({ ...passwordData, currentPassword: e.target.value })}
-                              className="dashboard-input"
-                              style={{
-                                width: '100%',
-                                padding: '12px',
-                                background: 'rgba(0, 0, 0, 0.3)',
-                                border: '1px solid rgba(201, 187, 160, 0.2)',
-                                borderRadius: '6px',
-                                color: '#ffffff',
-                                fontSize: '15px',
-                                fontFamily: 'var(--font-secondary)'
-                              }}
-                              placeholder="Enter current password"
-                            />
+                            <div style={{ position: 'relative' }}>
+                              <input
+                                type={showCurrentPassword ? "text" : "password"}
+                                value={passwordData.currentPassword}
+                                onChange={(e) => setPasswordData({ ...passwordData, currentPassword: e.target.value })}
+                                className="dashboard-input"
+                                style={{
+                                  width: '100%',
+                                  padding: '12px 46px 12px 12px',
+                                  background: 'rgba(0, 0, 0, 0.3)',
+                                  border: '1px solid rgba(201, 187, 160, 0.2)',
+                                  borderRadius: '6px',
+                                  color: '#ffffff',
+                                  fontSize: '15px',
+                                  fontFamily: 'var(--font-secondary)'
+                                }}
+                                placeholder="Enter current password"
+                              />
+                              <button
+                                type="button"
+                                onClick={() => setShowCurrentPassword(!showCurrentPassword)}
+                                style={{
+                                  position: 'absolute',
+                                  right: '12px',
+                                  top: '50%',
+                                  transform: 'translateY(-50%)',
+                                  background: 'none',
+                                  border: 'none',
+                                  cursor: 'pointer',
+                                  padding: '4px',
+                                  display: 'flex',
+                                  alignItems: 'center',
+                                  justifyContent: 'center',
+                                  transition: 'opacity 0.2s ease',
+                                  opacity: 0.6
+                                }}
+                                onMouseEnter={(e) => e.currentTarget.style.opacity = '1'}
+                                onMouseLeave={(e) => e.currentTarget.style.opacity = '0.6'}
+                              >
+                                {showCurrentPassword ? (
+                                  <EyeOff size={18} color="rgba(201, 187, 160, 0.6)" />
+                                ) : (
+                                  <Eye size={18} color="rgba(201, 187, 160, 0.6)" />
+                                )}
+                              </button>
+                            </div>
                           </div>
 
                           <div>
@@ -1191,23 +1223,52 @@ const Dashboard = () => {
                             }}>
                               New Password
                             </label>
-                            <input
-                              type="password"
-                              value={passwordData.newPassword}
-                              onChange={(e) => setPasswordData({ ...passwordData, newPassword: e.target.value })}
-                              className="dashboard-input"
-                              style={{
-                                width: '100%',
-                                padding: '12px',
-                                background: 'rgba(0, 0, 0, 0.3)',
-                                border: '1px solid rgba(201, 187, 160, 0.2)',
-                                borderRadius: '6px',
-                                color: '#ffffff',
-                                fontSize: '15px',
-                                fontFamily: 'var(--font-secondary)'
-                              }}
-                              placeholder="Enter new password (min 6 characters)"
-                            />
+                            <div style={{ position: 'relative' }}>
+                              <input
+                                type={showNewPassword ? "text" : "password"}
+                                value={passwordData.newPassword}
+                                onChange={(e) => setPasswordData({ ...passwordData, newPassword: e.target.value })}
+                                className="dashboard-input"
+                                style={{
+                                  width: '100%',
+                                  padding: '12px 46px 12px 12px',
+                                  background: 'rgba(0, 0, 0, 0.3)',
+                                  border: '1px solid rgba(201, 187, 160, 0.2)',
+                                  borderRadius: '6px',
+                                  color: '#ffffff',
+                                  fontSize: '15px',
+                                  fontFamily: 'var(--font-secondary)'
+                                }}
+                                placeholder="Enter new password (min 6 characters)"
+                              />
+                              <button
+                                type="button"
+                                onClick={() => setShowNewPassword(!showNewPassword)}
+                                style={{
+                                  position: 'absolute',
+                                  right: '12px',
+                                  top: '50%',
+                                  transform: 'translateY(-50%)',
+                                  background: 'none',
+                                  border: 'none',
+                                  cursor: 'pointer',
+                                  padding: '4px',
+                                  display: 'flex',
+                                  alignItems: 'center',
+                                  justifyContent: 'center',
+                                  transition: 'opacity 0.2s ease',
+                                  opacity: 0.6
+                                }}
+                                onMouseEnter={(e) => e.currentTarget.style.opacity = '1'}
+                                onMouseLeave={(e) => e.currentTarget.style.opacity = '0.6'}
+                              >
+                                {showNewPassword ? (
+                                  <EyeOff size={18} color="rgba(201, 187, 160, 0.6)" />
+                                ) : (
+                                  <Eye size={18} color="rgba(201, 187, 160, 0.6)" />
+                                )}
+                              </button>
+                            </div>
                           </div>
 
                           <div>
@@ -1220,23 +1281,52 @@ const Dashboard = () => {
                             }}>
                               Confirm New Password
                             </label>
-                            <input
-                              type="password"
-                              value={passwordData.confirmPassword}
-                              onChange={(e) => setPasswordData({ ...passwordData, confirmPassword: e.target.value })}
-                              className="dashboard-input"
-                              style={{
-                                width: '100%',
-                                padding: '12px',
-                                background: 'rgba(0, 0, 0, 0.3)',
-                                border: '1px solid rgba(201, 187, 160, 0.2)',
-                                borderRadius: '6px',
-                                color: '#ffffff',
-                                fontSize: '15px',
-                                fontFamily: 'var(--font-secondary)'
-                              }}
-                              placeholder="Confirm new password"
-                            />
+                            <div style={{ position: 'relative' }}>
+                              <input
+                                type={showConfirmPassword ? "text" : "password"}
+                                value={passwordData.confirmPassword}
+                                onChange={(e) => setPasswordData({ ...passwordData, confirmPassword: e.target.value })}
+                                className="dashboard-input"
+                                style={{
+                                  width: '100%',
+                                  padding: '12px 46px 12px 12px',
+                                  background: 'rgba(0, 0, 0, 0.3)',
+                                  border: '1px solid rgba(201, 187, 160, 0.2)',
+                                  borderRadius: '6px',
+                                  color: '#ffffff',
+                                  fontSize: '15px',
+                                  fontFamily: 'var(--font-secondary)'
+                                }}
+                                placeholder="Confirm new password"
+                              />
+                              <button
+                                type="button"
+                                onClick={() => setShowConfirmPassword(!showConfirmPassword)}
+                                style={{
+                                  position: 'absolute',
+                                  right: '12px',
+                                  top: '50%',
+                                  transform: 'translateY(-50%)',
+                                  background: 'none',
+                                  border: 'none',
+                                  cursor: 'pointer',
+                                  padding: '4px',
+                                  display: 'flex',
+                                  alignItems: 'center',
+                                  justifyContent: 'center',
+                                  transition: 'opacity 0.2s ease',
+                                  opacity: 0.6
+                                }}
+                                onMouseEnter={(e) => e.currentTarget.style.opacity = '1'}
+                                onMouseLeave={(e) => e.currentTarget.style.opacity = '0.6'}
+                              >
+                                {showConfirmPassword ? (
+                                  <EyeOff size={18} color="rgba(201, 187, 160, 0.6)" />
+                                ) : (
+                                  <Eye size={18} color="rgba(201, 187, 160, 0.6)" />
+                                )}
+                              </button>
+                            </div>
                           </div>
 
                           <div style={{

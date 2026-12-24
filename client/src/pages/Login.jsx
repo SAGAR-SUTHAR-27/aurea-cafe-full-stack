@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-import { Mail, Lock, Coffee } from 'lucide-react';
+import { Mail, Lock, Coffee, Eye, EyeOff } from 'lucide-react';
 import decorationImg from '../assets/decoration-cropped.png';
 import latteImg from '../assets/aurea-bg-latte.png';
 
@@ -10,6 +10,7 @@ const Login = () => {
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
+  const [showPassword, setShowPassword] = useState(false);
   
   const { login } = useAuth();
   const navigate = useNavigate();
@@ -254,14 +255,14 @@ const Login = () => {
                       }}
                     />
                     <input 
-                      type="password" 
+                      type={showPassword ? "text" : "password"}
                       value={password}
                       onChange={e => setPassword(e.target.value)}
                       required
                       placeholder="Enter your password"
                       style={{
                         width: '100%',
-                        padding: '14px 16px 14px 46px',
+                        padding: '14px 46px 14px 46px',
                         background: 'rgba(0, 0, 0, 0.3)',
                         border: '1px solid rgba(201, 187, 160, 0.2)',
                         borderRadius: '8px',
@@ -279,6 +280,32 @@ const Login = () => {
                         e.target.style.background = 'rgba(0, 0, 0, 0.3)';
                       }}
                     />
+                    <button
+                      type="button"
+                      onClick={() => setShowPassword(!showPassword)}
+                      style={{
+                        position: 'absolute',
+                        right: '16px',
+                        top: '50%',
+                        transform: 'translateY(-50%)',
+                        background: 'none',
+                        border: 'none',
+                        cursor: 'pointer',
+                        padding: '4px',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        transition: 'opacity 0.2s ease'
+                      }}
+                      onMouseEnter={(e) => e.currentTarget.style.opacity = '1'}
+                      onMouseLeave={(e) => e.currentTarget.style.opacity = '0.6'}
+                    >
+                      {showPassword ? (
+                        <EyeOff size={18} color="rgba(201, 187, 160, 0.6)" />
+                      ) : (
+                        <Eye size={18} color="rgba(201, 187, 160, 0.6)" />
+                      )}
+                    </button>
                   </div>
                 </div>
 
