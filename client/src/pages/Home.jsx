@@ -97,7 +97,7 @@ const Home = () => {
       <section
         className="relative overflow-hidden"
         style={{
-          minHeight: '100vh',
+          height: '100vh',
           marginTop: 0,
           paddingTop: 0,
           display: 'flex',

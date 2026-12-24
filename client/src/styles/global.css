@@ -48,6 +48,28 @@ h4 { font-size: var(--text-2xl); }
 h5 { font-size: var(--text-xl); }
 h6 { font-size: var(--text-lg); }
 
+/* ══════════ HERO SECTIONS ══════════ */
+
+.hero-section {
+  height: 100vh;
+  min-height: 600px; /* Fallback for small screens */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 500px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    min-height: 400px;
+  }
+}
+
 p {
   margin: 0;
   line-height: var(--leading-relaxed);
