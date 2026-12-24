@@ -313,11 +313,8 @@ const Menu = () => {
               <p>
                 {activeCategorySlug !== 'all' && CATEGORY_DESCRIPTIONS[activeCategorySlug]
                   ? CATEGORY_DESCRIPTIONS[activeCategorySlug]
-                  : `Explore ${filteredItems.length} handcrafted items designed to elevate your cafe experience.`}
+                  : `Explore handcrafted items designed to elevate your cafe experience.`}
               </p>
-            </div>
-            <div className="menu-section-stat">
-              {filteredItems.length} {filteredItems.length === 1 ? 'dish' : 'dishes'}
             </div>
           </div>
 
