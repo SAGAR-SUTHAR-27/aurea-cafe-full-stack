@@ -824,6 +824,12 @@ height: 370px;
 .our-story{
   padding-top: 80px;
 }
+@media (max-width: 400px) {
+.our-story2{
+  padding-top: 200px;
+}
+
+}
 /* ── About Section Responsive ── */
 @media (max-width: 850px) {
   .section .container > div[style*="display: grid"] {

@@ -4,7 +4,7 @@ import decorationImg from '../assets/decoration-cropped.png';
 
 const AboutSection = () => {
   return (
-    <section className="section our-story relative overflow-hidden" style={{ background: 'linear-gradient( rgb(0, 0, 0) 0%,  rgb(23, 17, 12) 100%)' }}>
+    <section className=" our-story our-story2 relative overflow-hidden" style={{ background: 'linear-gradient( rgb(0, 0, 0) 0%,  rgb(23, 17, 12) 100%)' }}>
       <div className="container">
         <div style={{
           display: 'grid',

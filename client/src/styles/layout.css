@@ -28,6 +28,23 @@
   }
 }
 
+/* Our Story section - flex column layout at 768px */
+@media (max-width: 768px) {
+  .our-story div[style*="display: grid"] {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 40px !important;
+  }
+  .our-story .about-img {
+    order: 2;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+  }
+  .our-story div[style*="textAlign: 'center'"] {
+    order: 1;
+  }
+}
+
 .section-head {
   display: flex;
   align-items: baseline;
