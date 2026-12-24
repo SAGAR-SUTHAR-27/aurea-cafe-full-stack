@@ -217,7 +217,7 @@ className='sagar'
                   color: 'white',
                   letterSpacing: '1.5px',
                   lineHeight: 1.1,
-                }}>1995</span>
+                }}>2016</span>
               </div>
             </div>
 

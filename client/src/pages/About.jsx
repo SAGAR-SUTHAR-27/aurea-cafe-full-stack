@@ -14,13 +14,25 @@ const About = () => {
           background: rgba(201, 187, 160, 0.06) !important;
           box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
         }
+        /* Fix About page hero visibility on small screens */
+        @media (max-width: 370px) {
+          section[style*="backgroundColor"] {
+            padding-top: 100px !important;
+            min-height: 100px !important;
+          }
+        }
+        @media (max-width: 450px) {
+          section[style*="backgroundColor"] {
+            padding-top: 110px !important;
+          }
+        }
       `}</style>
       
       <div className="animate-fade-in">
       {/* Black Header Section */}
       <section style={{
         backgroundColor:'black',
-        paddingTop: '100px',
+        paddingTop: '140px',
         paddingBottom: '0px',
         textAlign: 'center'
       }}>
