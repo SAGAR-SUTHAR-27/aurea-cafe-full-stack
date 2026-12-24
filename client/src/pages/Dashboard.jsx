@@ -56,6 +56,7 @@ const Dashboard = () => {
     publicReviews: true,
     marketingEmails: false
   });
+  const [showAccountPassword, setShowAccountPassword] = useState(false);
 
   // Fetch user's liked items
   useEffect(() => {
@@ -1605,6 +1606,100 @@ const Dashboard = () => {
                                 }} />
                               </span>
                             </label>
+                          </div>
+
+                          {/* Show Account Password */}
+                          <div className="dashboard-privacy-item" style={{
+                            display: 'flex',
+                            justifyContent: 'space-between',
+                            alignItems: 'center',
+                            padding: '14px',
+                            background: 'rgba(0, 0, 0, 0.2)',
+                            borderRadius: '6px',
+                            border: '1px solid rgba(201, 187, 160, 0.15)'
+                          }}>
+                            <div style={{ flex: 1 }}>
+                              <h4 style={{
+                                color: '#ffffff',
+                                fontSize: '15px',
+                                fontWeight: '500',
+                                margin: 0,
+                                marginBottom: '8px'
+                              }}>
+                                Account Password
+                              </h4>
+                              <div style={{
+                                position: 'relative',
+                                display: 'flex',
+                                alignItems: 'center',
+                                gap: '12px'
+                              }}>
+                                <input
+                                  type={showAccountPassword ? "text" : "password"}
+                                  value="••••••••••"
+                                  readOnly
+                                  style={{
+                                    flex: 1,
+                                    padding: '10px 12px',
+                                    background: 'rgba(0, 0, 0, 0.3)',
+                                    border: '1px solid rgba(201, 187, 160, 0.2)',
+                                    borderRadius: '6px',
+                                    color: showAccountPassword ? '#c9bba0' : '#ffffff',
+                                    fontSize: '14px',
+                                    fontFamily: 'monospace',
+                                    letterSpacing: '2px',
+                                    cursor: 'not-allowed'
+                                  }}
+                                />
+                                <button
+                                  type="button"
+                                  onClick={() => setShowAccountPassword(!showAccountPassword)}
+                                  style={{
+                                    padding: '10px 16px',
+                                    background: 'rgba(201, 187, 160, 0.1)',
+                                    border: '1px solid rgba(201, 187, 160, 0.3)',
+                                    borderRadius: '6px',
+                                    color: '#c9bba0',
+                                    fontSize: '13px',
+                                    fontWeight: '500',
+                                    cursor: 'pointer',
+                                    transition: 'all 0.2s ease',
+                                    display: 'flex',
+                                    alignItems: 'center',
+                                    gap: '6px',
+                                    whiteSpace: 'nowrap'
+                                  }}
+                                  onMouseEnter={(e) => {
+                                    e.target.style.background = 'rgba(201, 187, 160, 0.2)';
+                                    e.target.style.borderColor = 'rgba(201, 187, 160, 0.5)';
+                                  }}
+                                  onMouseLeave={(e) => {
+                                    e.target.style.background = 'rgba(201, 187, 160, 0.1)';
+                                    e.target.style.borderColor = 'rgba(201, 187, 160, 0.3)';
+                                  }}
+                                >
+                                  {showAccountPassword ? (
+                                    <>
+                                      <EyeOff size={16} />
+                                      Hide
+                                    </>
+                                  ) : (
+                                    <>
+                                      <Eye size={16} />
+                                      Show
+                                    </>
+                                  )}
+                                </button>
+                              </div>
+                              <p style={{
+                                color: 'rgba(231, 220, 199, 0.5)',
+                                fontSize: '11px',
+                                margin: '8px 0 0 0',
+                                fontStyle: 'italic'
+                              }}>
+                                Note: This displays placeholder text. Use "Change Password" above to update your password.
+                              </p>
+                            </div>
                           </div>
 
                           <button
