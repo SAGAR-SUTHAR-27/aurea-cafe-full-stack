@@ -1,8 +1,36 @@
 const { PrismaClient } = require('@prisma/client');
+const bcrypt = require('bcryptjs');
 const prisma = new PrismaClient();
 
 async function main() {
   console.log('Seeding database...');
+
+  // Create admin user
+  const adminEmail = 'admin@aureacafe.com';
+  const adminPassword = 'Admin@123';
+  
+  const existingAdmin = await prisma.user.findUnique({
+    where: { email: adminEmail }
+  });
+
+  if (!existingAdmin) {
+    const salt = await bcrypt.genSalt(10);
+    const hashedPassword = await bcrypt.hash(adminPassword, salt);
+    
+    await prisma.user.create({
+      data: {
+        name: 'Admin User',
+        email: adminEmail,
+        password: hashedPassword,
+        role: 'ADMIN'
+      }
+    });
+    console.log('✅ Admin user created:');
+    console.log('   Email: admin@aureacafe.com');
+    console.log('   Password: Admin@123');
+  } else {
+    console.log('ℹ️  Admin user already exists');
+  }
 
   // Create categories
   const breakfast = await prisma.category.upsert({
