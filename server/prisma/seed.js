@@ -6,50 +6,55 @@ async function main() {
 
   // Create categories
   const breakfast = await prisma.category.upsert({
-    where: { name: 'Breakfast' },
+    where: { slug: 'breakfast' },
     update: {},
     create: {
       name: 'Breakfast',
+      slug: 'breakfast',
       description: 'Start your day right',
       sortOrder: 1,
     },
   });
 
   const lunch = await prisma.category.upsert({
-    where: { name: 'Lunch' },
+    where: { slug: 'lunch' },
     update: {},
     create: {
       name: 'Lunch',
+      slug: 'lunch',
       description: 'Midday delights',
       sortOrder: 2,
     },
   });
 
   const dinner = await prisma.category.upsert({
-    where: { name: 'Dinner' },
+    where: { slug: 'dinner' },
     update: {},
     create: {
       name: 'Dinner',
+      slug: 'dinner',
       description: 'Evening specialties',
       sortOrder: 3,
     },
   });
 
   const beverages = await prisma.category.upsert({
-    where: { name: 'Beverages' },
+    where: { slug: 'beverages' },
     update: {},
     create: {
       name: 'Beverages',
+      slug: 'beverages',
       description: 'Refreshing drinks',
       sortOrder: 4,
     },
   });
 
   const desserts = await prisma.category.upsert({
-    where: { name: 'Desserts' },
+    where: { slug: 'desserts' },
     update: {},
     create: {
       name: 'Desserts',
+      slug: 'desserts',
       description: 'Sweet treats',
       sortOrder: 5,
     },
@@ -64,7 +69,7 @@ async function main() {
       price: 8.99,
       image: '/images/pancakes.jpg',
       categoryId: breakfast.id,
-      available: true,
+      featured: true,
     },
     {
       name: 'Eggs Benedict',
@@ -72,7 +77,6 @@ async function main() {
       price: 12.99,
       image: '/images/eggs-benedict.jpg',
       categoryId: breakfast.id,
-      available: true,
     },
     {
       name: 'Avocado Toast',
@@ -80,7 +84,7 @@ async function main() {
       price: 10.99,
       image: '/images/avocado-toast.jpg',
       categoryId: breakfast.id,
-      available: true,
+      featured: true,
     },
     // Lunch
     {
@@ -89,7 +93,6 @@ async function main() {
       price: 11.99,
       image: '/images/caesar-salad.jpg',
       categoryId: lunch.id,
-      available: true,
     },
     {
       name: 'Club Sandwich',
@@ -97,7 +100,6 @@ async function main() {
       price: 13.99,
       image: '/images/club-sandwich.jpg',
       categoryId: lunch.id,
-      available: true,
     },
     {
       name: 'Margherita Pizza',
@@ -105,7 +107,7 @@ async function main() {
       price: 14.99,
       image: '/images/margherita-pizza.jpg',
       categoryId: lunch.id,
-      available: true,
+      featured: true,
     },
     // Dinner
     {
@@ -114,7 +116,7 @@ async function main() {
       price: 22.99,
       image: '/images/grilled-salmon.jpg',
       categoryId: dinner.id,
-      available: true,
+      featured: true,
     },
     {
       name: 'Ribeye Steak',
@@ -122,7 +124,6 @@ async function main() {
       price: 28.99,
       image: '/images/ribeye-steak.jpg',
       categoryId: dinner.id,
-      available: true,
     },
     {
       name: 'Mushroom Risotto',
@@ -130,7 +131,6 @@ async function main() {
       price: 18.99,
       image: '/images/mushroom-risotto.jpg',
       categoryId: dinner.id,
-      available: true,
     },
     // Beverages
     {
@@ -139,7 +139,7 @@ async function main() {
       price: 4.99,
       image: '/images/cappuccino.jpg',
       categoryId: beverages.id,
-      available: true,
+      featured: true,
     },
     {
       name: 'Fresh Orange Juice',
@@ -147,7 +147,6 @@ async function main() {
       price: 5.99,
       image: '/images/orange-juice.jpg',
       categoryId: beverages.id,
-      available: true,
     },
     {
       name: 'Iced Latte',
@@ -155,7 +154,6 @@ async function main() {
       price: 5.49,
       image: '/images/iced-latte.jpg',
       categoryId: beverages.id,
-      available: true,
     },
     // Desserts
     {
@@ -164,7 +162,6 @@ async function main() {
       price: 7.99,
       image: '/images/chocolate-cake.jpg',
       categoryId: desserts.id,
-      available: true,
     },
     {
       name: 'Tiramisu',
@@ -172,7 +169,6 @@ async function main() {
       price: 8.99,
       image: '/images/tiramisu.jpg',
       categoryId: desserts.id,
-      available: true,
     },
     {
       name: 'Crème Brûlée',
@@ -180,7 +176,6 @@ async function main() {
       price: 7.49,
       image: '/images/creme-brulee.jpg',
       categoryId: desserts.id,
-      available: true,
     },
   ];
 
