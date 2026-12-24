@@ -6,7 +6,15 @@ import '../styles/menu-page.css';
 import decorationImg from '../assets/decoration-cropped.png';
 import latteImg from '../assets/aurea-bg-latte.png';
 
-// Fallback image in case an item has no image
+// Fallback images matching the Home page menu section per category
+const CATEGORY_FALLBACK_IMAGES = {
+  'signature-coffee': '/images/element-447251416-1789746785994.jpg.jpeg',
+  'classic-beverages': '/images/01a0de41-9346-7afb-9a47-ace204c92a96.webp',
+  'breakfast': '/images/01a0ecbb-6761-7d5c-852e-518cfc8726f6.webp',
+  'lunch': '/images/779c6cd2-6808-4ce9-b86d-b91f402b5ccf.webp',
+  'desserts': '/images/50e0b1b6-f778-4062-8210-8428eab4465f.webp',
+  'pastries': '/images/acc72074-f795-447b-b3b4-9527ecbcadc7.webp',
+};
 const DEFAULT_FALLBACK_IMAGE = '/images/element-447251416-1789746785994.jpg.jpeg';
 
 const CATEGORY_DESCRIPTIONS = {
@@ -88,7 +96,7 @@ const Menu = () => {
           ...item,
           categoryName: cat.name,
           categorySlug: cat.slug,
-          displayImage: item.image || DEFAULT_FALLBACK_IMAGE
+          displayImage: item.image || CATEGORY_FALLBACK_IMAGES[cat.slug] || DEFAULT_FALLBACK_IMAGE
         });
       });
     });
@@ -356,7 +364,7 @@ const Menu = () => {
                         className="menu-card-image"
                         loading="lazy"
                         onError={(e) => {
-                          e.target.src = DEFAULT_FALLBACK_IMAGE;
+                          e.target.src = CATEGORY_FALLBACK_IMAGES[item.categorySlug] || DEFAULT_FALLBACK_IMAGE;
                         }}
                       />
                       <div className="menu-card-gradient" />
@@ -419,7 +427,7 @@ const Menu = () => {
                       className="menu-editorial-thumb"
                       loading="lazy"
                       onError={(e) => {
-                        e.target.src = DEFAULT_FALLBACK_IMAGE;
+                        e.target.src = CATEGORY_FALLBACK_IMAGES[item.categorySlug] || DEFAULT_FALLBACK_IMAGE;
                       }}
                     />
 
