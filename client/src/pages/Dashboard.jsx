@@ -252,13 +252,6 @@ const Dashboard = () => {
       fetchAccountPassword();
     }
   }, [showPrivacyForm, token]);
-    } catch (error) {
-      console.error('Failed to change password:', error);
-      alert(error.message);
-    } finally {
-      setChangingPassword(false);
-    }
-  };
 
   if (!user) return null;
 
