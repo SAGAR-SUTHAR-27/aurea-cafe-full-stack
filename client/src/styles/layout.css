@@ -23,6 +23,9 @@
   .section {
     padding: 0px 0;
   }
+  .our-story{
+    padding-bottom: 50px;
+  }
 }
 
 .section-head {
@@ -826,7 +829,7 @@ footer::before {
   }
 }
 .bg-walnut-deep {
-  padding-top: 90px;
+  padding-top: 10px;
 }
 
 @media (max-width: 850px) {

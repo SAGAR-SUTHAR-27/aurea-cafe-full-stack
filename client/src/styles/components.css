@@ -807,7 +807,23 @@ height: 370px;
   backdrop-filter: blur(px);
   -webkit-backdrop-filter: blur(10px);
 }
+@media (max-width: 769px) {
+.section-head{
+  gap: 10px;
+}
 
+}
+
+.special-dish{
+  padding-top: 85px;
+  padding-bottom: 10px;
+}
+.special-dish2{
+  padding-bottom: 70px;
+}
+.our-story{
+  padding-top: 80px;
+}
 /* ── About Section Responsive ── */
 @media (max-width: 850px) {
   .section .container > div[style*="display: grid"] {
@@ -822,7 +838,7 @@ height: 370px;
 
   /* Ensure proper spacing on About Section */
   section.bg-walnut-deep {
-    padding-top: 150px !important;
+    padding-top: 10px !important;
     padding-bottom: 80px !important;
   }
 

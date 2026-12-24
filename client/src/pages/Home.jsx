@@ -266,7 +266,7 @@ const Home = () => {
       </section>
 
       {/* Special Dish Section */}
-      <section className="section bg-walnut-deep" style={{ overflow: 'hidden', background: 'linear-gradient(180deg, #17110C 0%, #0d0d0dff 100%)' }}>
+      <section className="section special-dish " style={{ overflow: 'hidden', background: 'linear-gradient(180deg, #17110C 0%, #0d0d0dff 100%)' }}>
         <div className="container">
           {/* Section Header */}
           <div className="section-head" style={{ textAlign: 'center', flexDirection: 'column', alignItems: 'center', marginBottom: '56px' }}>
@@ -472,7 +472,7 @@ const Home = () => {
       </section>
 
       {/* ═══════════ MENU SECTION ═══════════ */}
-      <section className="section bg-walnut-deep" style={{ overflow: 'hidden',borderBottom:'1px solid rgba(231, 220, 199, 0.1)', background: 'linear-gradient(180deg, #0d0d0d 0%, #17110C 100%)', position: 'relative' }}>
+      <section className="section special-dish special-dish2" style={{ overflow: 'hidden',borderBottom:'1px solid rgba(231, 220, 199, 0.1)', background: 'linear-gradient(180deg, #0d0d0d 0%, #17110C 100%)', position: 'relative' }}>
         {/* Chalk food illustration — right side */}
         <div className='left-food' style={{
           position: 'absolute',
@@ -534,6 +534,9 @@ const Home = () => {
             padding: 'clamp(32px, 5vw, 72px) clamp(24px, 4vw, 64px)',
             maxWidth: '900px',
             margin: '0 auto',
+            backgroundColor: 'rgba(18, 13, 9, 0.6)',
+            backdropFilter: 'blur(10px)',
+            WebkitBackdropFilter: 'blur(10px)',
           }}>
             {/* Ornamental Corners */}
             <img src="/images/retro-corner.png" alt="" style={{ position: 'absolute', top: 0, borderRadius:'12px', left: 0, width: '80px', height: '80px', objectFit: 'contain', pointerEvents: 'none', zIndex: 2 }} />
