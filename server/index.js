@@ -9,7 +9,7 @@ const PORT = process.env.PORT || 5000;
 
 // CORS configuration for Vercel
 const corsOptions = {
-  origin: [process.env.CLIENT_URL || 'https://agent-6b2c3624ae618803c95--aurea-cafe-full-stack.netlify.app/'],
+  origin: [process.env.CLIENT_URL || 'https://aurea-cafe-full-stack.vercel.app/'],
   credentials: true,
   optionsSuccessStatus: 200
 };
