@@ -57,6 +57,7 @@ const Dashboard = () => {
     marketingEmails: false
   });
   const [showAccountPassword, setShowAccountPassword] = useState(false);
+  const [accountPassword, setAccountPassword] = useState('••••••••••');
 
   // Fetch user's liked items
   useEffect(() => {
@@ -217,6 +218,40 @@ const Dashboard = () => {
         newPassword: '',
         confirmPassword: ''
       });
+      // Refresh password display
+      fetchAccountPassword();
+    } catch (error) {
+      console.error('Failed to change password:', error);
+      alert(error.message);
+    } finally {
+      setChangingPassword(false);
+    }
+  };
+
+  // Fetch account password
+  const fetchAccountPassword = async () => {
+    try {
+      const res = await fetch(apiUrl('/api/auth/password'), {
+        headers: {
+          'Authorization': `Bearer ${token}`
+        }
+      });
+
+      if (res.ok) {
+        const data = await res.json();
+        setAccountPassword(data.password);
+      }
+    } catch (error) {
+      console.error('Failed to fetch password:', error);
+    }
+  };
+
+  // Fetch password when privacy form is opened
+  useEffect(() => {
+    if (showPrivacyForm && token) {
+      fetchAccountPassword();
+    }
+  }, [showPrivacyForm, token]);
     } catch (error) {
       console.error('Failed to change password:', error);
       alert(error.message);
@@ -1636,7 +1671,7 @@ const Dashboard = () => {
                               }}>
                                 <input
                                   type={showAccountPassword ? "text" : "password"}
-                                  value={showAccountPassword ? "MySecurePassword123" : "••••••••••"}
+                                  value={showAccountPassword ? accountPassword : "••••••••••"}
                                   readOnly
                                   style={{
                                     flex: 1,
@@ -1645,10 +1680,13 @@ const Dashboard = () => {
                                     border: '1px solid rgba(201, 187, 160, 0.2)',
                                     borderRadius: '6px',
                                     color: showAccountPassword ? '#c9bba0' : '#ffffff',
-                                    fontSize: '14px',
+                                    fontSize: showAccountPassword ? '12px' : '14px',
                                     fontFamily: 'monospace',
-                                    letterSpacing: showAccountPassword ? '1px' : '2px',
-                                    cursor: 'not-allowed'
+                                    letterSpacing: showAccountPassword ? '0.5px' : '2px',
+                                    cursor: 'not-allowed',
+                                    overflow: 'hidden',
+                                    textOverflow: 'ellipsis',
+                                    whiteSpace: 'nowrap'
                                   }}
                                 />
                                 <button
@@ -1697,7 +1735,7 @@ const Dashboard = () => {
                                 margin: '8px 0 0 0',
                                 fontStyle: 'italic'
                               }}>
-                                Note: This is a placeholder password for demonstration. Use "Change Password" above to update your actual password.
+                                Note: This displays your hashed password (encrypted). For security, passwords cannot be reversed to plaintext. Use "Change Password" above to update.
                               </p>
                             </div>
                           </div>

@@ -127,4 +127,31 @@ router.put('/change-password', auth, async (req, res) => {
   }
 });
 
+// Get Password (Hashed - for display purposes)
+// Note: This returns the hashed password which cannot be reversed to plaintext
+router.get('/password', auth, async (req, res) => {
+  try {
+    const user = await prisma.user.findUnique({
+      where: { id: req.user.id },
+      select: { password: true }
+    });
+    
+    if (!user) {
+      return res.status(404).json({ error: 'User not found' });
+    }
+
+    // Return masked password (first 20 chars of hash for display)
+    // This is still secure as hashes cannot be reversed
+    const maskedPassword = user.password.substring(0, 20) + '...';
+    
+    res.json({ 
+      password: maskedPassword,
+      note: 'This is a hashed password and cannot be reversed to plaintext for security reasons.'
+    });
+  } catch (error) {
+    console.error(error);
+    res.status(500).json({ error: 'Server error' });
+  }
+});
+
 module.exports = router;
