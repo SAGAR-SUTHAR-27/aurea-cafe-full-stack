@@ -259,6 +259,13 @@ const Gallery = () => {
             opacity: 1;
           }
         }
+        
+        /* Responsive: Stack title vertically at 769px and below */
+        @media (max-width: 769px) {
+          .gallery-title-heading {
+            flex-direction: column !important;
+          }
+        }
       `}</style>
 
       <div className="animate-fade-in page-content">
@@ -369,14 +376,13 @@ const Gallery = () => {
                 marginRight: 'auto'
               }} 
             />
-            <h1 style={{ 
+            <h1 className="gallery-title-heading" style={{ 
               color: 'white', 
               fontSize: 'clamp(36px, 5vw, 56px)',
               marginBottom: '20px',
               letterSpacing: '2px',
               lineHeight: '1.2',
               display: 'flex',
-              flexDirection: 'column',
               alignItems: 'center',
               justifyContent: 'center',
               gap: '10px'
