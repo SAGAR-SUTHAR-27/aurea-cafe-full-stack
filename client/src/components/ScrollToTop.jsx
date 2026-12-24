@@ -3,20 +3,26 @@ import { ChevronUp } from 'lucide-react';
 
 const ScrollToTop = () => {
   const [isVisible, setIsVisible] = useState(false);
+  const [scrollProgress, setScrollProgress] = useState(0);
 
-  // Show button when page is scrolled down
+  // Show button and calculate scroll progress
   useEffect(() => {
-    const toggleVisibility = () => {
-      if (window.pageYOffset > 300) {
+    const handleScroll = () => {
+      const scrollTop = window.pageYOffset;
+      const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrollPercent = (scrollTop / docHeight) * 100;
+      
+      setScrollProgress(scrollPercent);
+      
+      if (scrollTop > 300) {
         setIsVisible(true);
       } else {
         setIsVisible(false);
       }
     };
 
-    window.addEventListener('scroll', toggleVisibility);
-
-    return () => window.removeEventListener('scroll', toggleVisibility);
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   // Scroll to top smoothly
@@ -34,19 +40,19 @@ const ScrollToTop = () => {
           onClick={scrollToTop}
           style={{
             position: 'fixed',
-            bottom: '30px',
-            right: '30px',
-            width: '50px',
-            height: '50px',
+            bottom: '40px',
+            right: '40px',
+            width: '65px',
+            height: '65px',
             borderRadius: '50%',
-            background: 'rgba(201, 187, 160, 0.9)',
-            border: '2px solid rgba(201, 187, 160, 0.3)',
-            color: '#120d09',
+            background: 'rgba(18, 13, 9, 0.85)',
+            border: 'none',
+            color: '#c9bba0',
             cursor: 'pointer',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            boxShadow: '0 4px 15px rgba(0, 0, 0, 0.3)',
+            boxShadow: '0 4px 20px rgba(0, 0, 0, 0.5)',
             transition: 'all 0.3s ease',
             zIndex: 1000,
             backdropFilter: 'blur(10px)',
@@ -55,18 +61,54 @@ const ScrollToTop = () => {
             animation: 'fadeIn 0.3s ease-in-out'
           }}
           onMouseEnter={(e) => {
-            e.target.style.background = '#c9bba0';
-            e.target.style.transform = 'translateY(-3px)';
-            e.target.style.boxShadow = '0 6px 20px rgba(201, 187, 160, 0.4)';
+            e.target.style.background = 'rgba(18, 13, 9, 0.95)';
+            e.target.style.transform = 'scale(1.05)';
+            e.target.style.boxShadow = '0 6px 25px rgba(201, 187, 160, 0.3)';
           }}
           onMouseLeave={(e) => {
-            e.target.style.background = 'rgba(201, 187, 160, 0.9)';
-            e.target.style.transform = 'translateY(0)';
-            e.target.style.boxShadow = '0 4px 15px rgba(0, 0, 0, 0.3)';
+            e.target.style.background = 'rgba(18, 13, 9, 0.85)';
+            e.target.style.transform = 'scale(1)';
+            e.target.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.5)';
           }}
           aria-label="Scroll to top"
         >
-          <ChevronUp size={24} strokeWidth={2.5} />
+          <svg
+            style={{
+              position: 'absolute',
+              top: 0,
+              left: 0,
+              width: '100%',
+              height: '100%',
+              transform: 'rotate(-90deg)',
+              pointerEvents: 'none'
+            }}
+          >
+            {/* Background circle */}
+            <circle
+              cx="32.5"
+              cy="32.5"
+              r="30"
+              fill="none"
+              stroke="rgba(201, 187, 160, 0.2)"
+              strokeWidth="3"
+            />
+            {/* Progress circle */}
+            <circle
+              cx="32.5"
+              cy="32.5"
+              r="30"
+              fill="none"
+              stroke="#c9bba0"
+              strokeWidth="3"
+              strokeLinecap="round"
+              strokeDasharray={`${2 * Math.PI * 30}`}
+              strokeDashoffset={`${2 * Math.PI * 30 * (1 - scrollProgress / 100)}`}
+              style={{
+                transition: 'stroke-dashoffset 0.1s ease'
+              }}
+            />
+          </svg>
+          <ChevronUp size={28} strokeWidth={2.5} style={{ position: 'relative', zIndex: 1 }} />
         </button>
       )}
 
@@ -74,20 +116,20 @@ const ScrollToTop = () => {
         @keyframes fadeIn {
           from {
             opacity: 0;
-            transform: translateY(10px);
+            transform: scale(0.8);
           }
           to {
             opacity: 1;
-            transform: translateY(0);
+            transform: scale(1);
           }
         }
 
         @media (max-width: 768px) {
           button[aria-label="Scroll to top"] {
-            bottom: 20px !important;
-            right: 20px !important;
-            width: 45px !important;
-            height: 45px !important;
+            bottom: 25px !important;
+            right: 25px !important;
+            width: 60px !important;
+            height: 60px !important;
           }
         }
       `}</style>
