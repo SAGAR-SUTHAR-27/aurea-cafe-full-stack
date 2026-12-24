@@ -674,7 +674,7 @@ const Dashboard = () => {
                 <div style={{ display: 'grid', gap: '24px' }}>
                   {/* Profile Settings Section */}
                   <div style={{
-                    padding: '28px',
+                    padding: '18px',
                     background: 'rgba(0, 0, 0, 0.3)',
                     borderRadius: '12px',
                     border: '1px solid rgba(201, 187, 160, 0.1)'

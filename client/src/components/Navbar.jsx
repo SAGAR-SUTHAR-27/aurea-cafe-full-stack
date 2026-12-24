@@ -360,6 +360,7 @@ const Navbar = () => {
             <div style={{
               textAlign: 'center',
               padding: '14px',
+              marginBottom:'100px',
               background: 'rgba(201, 187, 160, 0.08)',
               borderRadius: '8px',
               border: '1px solid rgba(201, 187, 160, 0.2)',

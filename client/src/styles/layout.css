@@ -702,7 +702,7 @@ footer::before {
 
   /* Pizza icon in hero */
   .container h1 img {
-    width: 60px !important;
+    width: 100px !important;
   }
 
   /* Hero description text */
@@ -735,6 +735,10 @@ footer::before {
     font-size: clamp(52px, 5vw, 48px) !important;
 }
 
+.container h1 img {
+    width: 60px !important;
+    margin-top: 10px;
+  }
 }
 @media (max-width: 480px) {
   /* Further reduce padding on small screens */
@@ -903,19 +907,19 @@ footer::before {
 }
 
 .philo{
-  padding-top: 120px;
+  padding-top: 30px;
 }
 
 @media (max-width: 700px) {
 
  .philo{
-    padding-top: 40px;
+    padding-top: 0px;
   }
 
 }
 @media (max-width: 500px) {
 .philo{
-  padding-top: 20px;
+  padding-top: 0px;
 }
 
 }
@@ -1029,7 +1033,7 @@ justify-self: center;
 
   /* Main grid gap */
   .grid.md-grid-cols-2 {
-    gap: 24px !important;
+    gap: 44px !important;
   }
 }
 
@@ -1046,7 +1050,7 @@ justify-self: center;
 
   /* Main grid gap */
   .grid.md-grid-cols-2 {
-    gap: 20px !important;
+    gap: 40px !important;
   }
 }
 .tex{

@@ -10,7 +10,8 @@ const AboutSection = () => {
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
           gap: '50px',
-          alignItems: 'center'
+          alignItems: 'center',
+          marginBottom:'70px'
         }}>
           {/* LEFT SIDE */}
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center' }}>

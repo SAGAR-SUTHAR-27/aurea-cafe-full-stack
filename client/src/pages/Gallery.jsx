@@ -385,13 +385,14 @@ const Gallery = () => {
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              gap: '10px'
+              gap: '10px',
+              flexWrap: 'wrap'
             }}>
-           
-           
-              The Aurea <span style={{ color: '#c9bba0' }}>Experience</span>
-              <img src={pizzaIcon} alt="pizza" style={{ width: '80px',borderRadius:'50px', filter: 'opacity(1)',marginLeft:'-10px'  }} />
-           
+              <span>The Aurea</span>
+              <span style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                <span style={{ color: '#c9bba0' }}>Experience</span>
+                <img src={pizzaIcon} alt="pizza" style={{ width: '80px',borderRadius:'50px', filter: 'opacity(1)'  }} />
+              </span>
             </h1>
             <p style={{ 
               color: 'rgba(255, 255, 255, 0.7)', 
@@ -678,7 +679,10 @@ const Gallery = () => {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '8px',
-                  marginTop: '16px'
+                  marginTop: '16px',
+                  
+                backgroundColor: 'rgba(18, 13, 9, 0.3)',
+            backdropFilter: 'blur(5px)',
                 }}
               >
                 <Camera size={18} />

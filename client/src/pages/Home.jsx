@@ -534,8 +534,8 @@ const Home = () => {
             padding: 'clamp(32px, 5vw, 72px) clamp(24px, 4vw, 64px)',
             maxWidth: '900px',
             margin: '0 auto',
-            backgroundColor: 'rgba(18, 13, 9, 0.6)',
-            backdropFilter: 'blur(10px)',
+            backgroundColor: 'rgba(18, 13, 9, 0.3)',
+            backdropFilter: 'blur(5px)',
             WebkitBackdropFilter: 'blur(10px)',
           }}>
             {/* Ornamental Corners */}

@@ -805,7 +805,7 @@ height: 370px;
 /* Home menu container blur background */
 .home-menu-container {
   backdrop-filter: blur(px);
-  -webkit-backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(3px);
 }
 @media (max-width: 769px) {
 .section-head{
