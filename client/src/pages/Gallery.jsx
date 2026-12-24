@@ -259,6 +259,14 @@ const Gallery = () => {
             opacity: 1;
           }
         }
+        
+        /* Responsive: Wrap "The Aurea Experience" at 768px and below */
+        @media (max-width: 768px) {
+          h1[style*="The Aurea"] {
+            flex-direction: column !important;
+            gap: 0px !important;
+          }
+        }
       `}</style>
 
       <div className="animate-fade-in page-content">

@@ -43,7 +43,7 @@ const About = () => {
       <AboutSection />
 
       {/* The Aurea Philosophy - Redesigned */}
-      <section className="section height bg-walnut-deep" style={{ 
+      <section className="height philo" style={{ 
         position: 'relative', 
         overflow: 'hidden',
         background: 'linear-gradient(180deg, #17110C 0%, #0d0d0d 100%)'

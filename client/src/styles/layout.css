@@ -23,6 +23,7 @@
   .section {
     padding: 0px 0;
   }
+ 
   .our-story{
     padding-bottom: 50px;
   }
@@ -33,7 +34,7 @@
   .our-story div[style*="display: grid"] {
     display: flex !important;
     flex-direction: column !important;
-    gap: 40px !important;
+    gap: 100px !important;
   }
   .our-story .about-img {
     order: 2;
@@ -884,7 +885,7 @@ footer::before {
   /* Gallery grid single column */
   .container > div[style*="display: grid"] {
     grid-template-columns: 1fr !important;
-    gap: 24px !important;
+    gap: 90px !important;
   }
 
   /* Gallery intro text */
@@ -897,11 +898,27 @@ footer::before {
   /* Gallery grid adjustments */
   .container > div[style*="display: grid"] {
     grid-auto-rows: 300px !important;
-    gap: 20px !important;
+    gap: 70px !important;
   }
 }
 
+.philo{
+  padding-top: 120px;
+}
 
+@media (max-width: 700px) {
+
+ .philo{
+    padding-top: 40px;
+  }
+
+}
+@media (max-width: 500px) {
+.philo{
+  padding-top: 20px;
+}
+
+}
 @media (max-width: 700px) {
 
 .food-opa{
