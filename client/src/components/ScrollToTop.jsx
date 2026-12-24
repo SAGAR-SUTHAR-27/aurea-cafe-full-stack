@@ -77,8 +77,8 @@ const ScrollToTop = () => {
               position: 'absolute',
               top: 0,
               left: 0,
-              width: '100%',
-              height: '100%',
+              width: '65px',
+              height: '65px',
               transform: 'rotate(-90deg)',
               pointerEvents: 'none'
             }}
@@ -87,22 +87,22 @@ const ScrollToTop = () => {
             <circle
               cx="32.5"
               cy="32.5"
-              r="30"
+              r="29"
               fill="none"
               stroke="rgba(201, 187, 160, 0.2)"
-              strokeWidth="3"
+              strokeWidth="4"
             />
             {/* Progress circle */}
             <circle
               cx="32.5"
               cy="32.5"
-              r="30"
+              r="29"
               fill="none"
               stroke="#c9bba0"
-              strokeWidth="3"
+              strokeWidth="4"
               strokeLinecap="round"
-              strokeDasharray={`${2 * Math.PI * 30}`}
-              strokeDashoffset={`${2 * Math.PI * 30 * (1 - scrollProgress / 100)}`}
+              strokeDasharray={`${2 * Math.PI * 29}`}
+              strokeDashoffset={`${2 * Math.PI * 29 * (1 - scrollProgress / 100)}`}
               style={{
                 transition: 'stroke-dashoffset 0.1s ease'
               }}
@@ -130,6 +130,15 @@ const ScrollToTop = () => {
             right: 25px !important;
             width: 60px !important;
             height: 60px !important;
+          }
+          button[aria-label="Scroll to top"] svg {
+            width: 60px !important;
+            height: 60px !important;
+          }
+          button[aria-label="Scroll to top"] svg circle {
+            cx: 30 !important;
+            cy: 30 !important;
+            r: 27 !important;
           }
         }
       `}</style>
