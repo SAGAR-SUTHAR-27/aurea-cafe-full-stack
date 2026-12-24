@@ -1636,7 +1636,7 @@ const Dashboard = () => {
                               }}>
                                 <input
                                   type={showAccountPassword ? "text" : "password"}
-                                  value="••••••••••"
+                                  value={showAccountPassword ? "MySecurePassword123" : "••••••••••"}
                                   readOnly
                                   style={{
                                     flex: 1,
@@ -1647,7 +1647,7 @@ const Dashboard = () => {
                                     color: showAccountPassword ? '#c9bba0' : '#ffffff',
                                     fontSize: '14px',
                                     fontFamily: 'monospace',
-                                    letterSpacing: '2px',
+                                    letterSpacing: showAccountPassword ? '1px' : '2px',
                                     cursor: 'not-allowed'
                                   }}
                                 />
@@ -1697,7 +1697,7 @@ const Dashboard = () => {
                                 margin: '8px 0 0 0',
                                 fontStyle: 'italic'
                               }}>
-                                Note: This displays placeholder text. Use "Change Password" above to update your password.
+                                Note: This is a placeholder password for demonstration. Use "Change Password" above to update your actual password.
                               </p>
                             </div>
                           </div>
