@@ -259,14 +259,6 @@ const Gallery = () => {
             opacity: 1;
           }
         }
-        
-        /* Responsive: Wrap "The Aurea Experience" at 768px and below */
-        @media (max-width: 768px) {
-          h1[style*="The Aurea"] {
-            flex-direction: column !important;
-            gap: 0px !important;
-          }
-        }
       `}</style>
 
       <div className="animate-fade-in page-content">
@@ -384,12 +376,16 @@ const Gallery = () => {
               letterSpacing: '2px',
               lineHeight: '1.2',
               display: 'flex',
+              flexDirection: 'column',
               alignItems: 'center',
               justifyContent: 'center',
               gap: '10px'
             }}>
+           
+           
               The Aurea <span style={{ color: '#c9bba0' }}>Experience</span>
               <img src={pizzaIcon} alt="pizza" style={{ width: '80px',borderRadius:'50px', filter: 'opacity(1)',marginLeft:'-10px'  }} />
+           
             </h1>
             <p style={{ 
               color: 'rgba(255, 255, 255, 0.7)', 
